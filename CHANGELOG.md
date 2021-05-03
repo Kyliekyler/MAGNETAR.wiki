@@ -1,0 +1,255 @@
+# Changelog
+<p align="center">
+  <img src="https://github.com/Kyliekyler/MAGNETAR/blob/master/.github/logo.png">
+  Eliminate Lags and Throttling — Run Your Game Smoothly and Comfortably with No Substantial Performance Drops
+</p>
+
+## LIMA (2105031710)
+- Added MAGNETAR CLI
+- Added MAGNEPEDIA (Wiki)
+- Added Auto Config Backup and Restore
+- Added Initial API 31 Support
+- Added Core Control
+- Added Per-App-Profiling
+- Added Configurable Thermal Threshold
+- Added Notification Toggler
+- Added Config Backup Import/Export
+- Added Database Viewer
+- Compiled with Clang 12
+- Fixed Logging On Android 11
+- Fixed Freezing Issues
+- Fixed Install Duplication
+- Moved Thermal Disabler On CLI
+- Moved Log Viewer On CLI
+- Reduced Module Size By 53%
+- Optimized Overall Performance
+- Optimized Mode Switching Algorithm
+- Optimized Engine Runtime
+- Optimized Endurance+ and Cooldown Mode
+- Miscellaneous Bug Fixes and Improvements
+
+## KILO (2101290110)
+- Fixed Bootloop Issues
+- Fixed Looping Balance/Balance+ Mode
+
+## KILO (2101282050)
+- Proper Android 11 Support
+- Compiled w/ Clang 11
+  - O3 Optimization Flag Enabled
+- Added Option To Opt In/Out For Thermal Installation
+- Added Notifications To See Which Mode Is Active
+- Improved Mode Changing Method For Faster Mode Switching
+  - Terminal Command To Change Mode
+    ```
+    Command:
+      setprop magnetar <integer>
+    
+    Modes:
+      0 = Adaptive Mode
+      1 = Endurance Mode
+      2 = Balance/Balance+ Mode
+      3 = Extreme Mode
+
+    Example:
+      setprop magnetar 0
+    ```
+- Improved Debug Logging
+  - Shows All Errors That Magnetar Makes
+- Improved Binary Execution Time
+- Fixed CPU Freq Shown On Logs
+- Miscellaneous Changes
+  - Renamed magne.log To main.log
+  - Removed mode.txt
+  - Removed Conflict Detector (Flash Other AIO Tweaker At Your Own Risk!)
+- Optimized Performance & AIE Runtime Experience
+- Various Bug Fixes & Stability Improvements
+
+## JULIET (2010052351)
+- Added Android 11 Support
+- Compiled w/ Clang 10.0.1
+  - O3 Optimization Enabled
+- Improved CPU Load Calculations
+- Improved Config Backup & Restore
+- Improved Game Detection
+- Increased Temperature Threshold by 3°C
+- Miscellaneous Changes
+- New Modes
+  - 0 = Adaptive
+  - 1 = Endurance
+  - 2 = Balance / Balance+
+  - 3 = Extreme
+- Optimized Overall Performance
+- Various Bug Fixes & Stability Improvements
+
+## INDIA (2006121454)
+- Added Config Backup
+  - Restores Default Config On Uninstall
+- Added Error Logger
+  - Can Be Found As "error.txt" On MAGNETAR Folder
+- Improved Adaptive Mode
+  - Better Game Detection
+  - Much Accurate Mode Switcher
+- Improved Performance
+  - Better & Updated Tweaks
+- Improved Charge Mode Algorithm
+- Various Bug Fixes
+
+## HOTEL (2005050000)
+- Compiled w/ GCC 9
+  - LTO & O3 Optimization Enabled
+- All Tweaks Updated
+- Bug Fixes
+  - Fixed Folder Issue
+  - Fixed Random Reboot
+  - More...
+- Added Doze Optimization
+- Added Logging Switch
+  - 0 = Disable Logging
+  - 1 = Normal Logging
+  - 2 = Aggressive Logging
+  - 3 = Sush Logging
+- Added Log Trimmer
+  - Trim Logs Per Thread Count
+- Added Game Mode (MODE 4)
+  - Bypass Temp Limit
+  - Better Ram Management For Gaming
+  - Optimized Performance
+  - Shows Current CPU/GPU/RAM Stats
+- Added Ultra Powersave
+  - Activated When Batt is Lower Than 10%
+- Added Charge Mode
+  - Activated When Charging
+- Renamed Idle Mode to Powersave Mode
+- Renamed Moderate Mode to Balanced Mode
+- Disabled Module Detection
+  - Run when Conflicting Module was Disabled
+- Improved CPU and GPU Tuning
+- Improved Adaptive and Sleep Mode
+- Improved Mode Switching
+- Improved Powesave Mode
+  - 20% Less Power Draw
+  - Improved SOT
+- Improved Balanced Mode
+  - 10% Less Power Draw
+- Updated Conflict Library
+- Stability Improvements
+
+## GOLF (2004020115)
+- Hotfix
+  - Fixed Stucked Module
+- A Bit Faster Module Logging
+
+## GOLF (2004012304)
+- Introduction of Modes
+  - Adaptive 
+  - Idle
+  - Moderate
+  - Performance
+  - Cooldown – Triggered when Temp Hits 45°C
+  - Sleep – Triggered when Screen was Turned OFF
+- Mode Switch Made Easy
+  - Can Be Done WITHOUT REBOOTING
+  - See Instructions
+- Support For All SOC
+  - 32bit and 64bit
+- Anti-Blocking Parameters Added
+  - Unique ID For Each Installation
+- Updated GPU Tweaks
+- Fixed Missing Folder on Android 10
+- API Support From As Low As Android 5
+- Removed Unnecessary Script
+- Various Bug Fixes & Improvements
+
+## FOXTROT (1910121000)
+- Various Important Bug Fix
+
+## FOXTROT (1910112244)
+- Fixed After-Reboot-Execution
+
+## FOXTROT (1910111955)
+- Fixed .MAGNE.BIN Path Detection
+
+## FOXTROT (1910111550)
+- Anti-Kang Parameters
+- Fully Rewritten For Efficiency
+- Not Forcing Config To Avoid Conflicts
+- Force High Quality Graphics
+- Added RAM Gaming Configuration
+- Adjusted Kernel Gaming Config
+- Removed Governor Config For CPU & GPU
+- Fixed Lag When Certain Temp Reached
+- Much Better Temps
+- Removed SoundFX
+- Updated Props
+- Compiled With Clang 
+  - 32bit and 64bit SOC Support
+- All New Logging System
+  - Detailed Logging
+- Improved SOC Detection
+  - Fixed Recovery Installation
+- Smoother UI
+  - FPS Unlocking
+  - Auto Freq
+- Reduced Idle Drain
+  - Adjusted LPM Parameters
+  - Disabled Debuggers
+- EAS / HMP Tuning
+- Better Color Adjustment
+- More...
+  
+## ECHO (1909230945)
+- Various Adjustments
+- Smoother Performance
+- Added SD855 Support
+- Added SoundFX Opt-in/out
+- Added More GPU/CPU Tweaks
+- Fixed Wifi Issues On Some Devices
+- Fixed Static Call Sound
+- Fixed Scroll Bug
+- Fixed Module Logging Duplicate
+- Updated Thermal
+- Better Idling
+  - Reduced Heating
+  - Lower Batt Consumption
+- Updated Props
+  - Removed Various Props
+  - Reverted Some Props from Build 1909101057
+- Smart Fast Charge
+  - Lowering Charge Input When Battery Temp Reached 45°C
+- Improved Log Checking
+- Increased Override Time To 3mins After Boot
+
+## DELTA (1909191327)
+- Support for All Devices Using QComm Snapdragon SOC
+- Improved System Speed
+- Improved App Launch Speed
+- Improved IPV4 Traffic
+- Improved Module Logging
+- Better Temperature
+- Lower Battery Consumption
+- Adjusted KCAL Values
+- Updated Props
+- Cleanup and Optimizations
+
+## CHARLIE (1909101057)
+- Performance Improvements
+- Proper Android 10 Support
+- Updated Props
+- Extended Min API to 25
+- Added More Devices to Run Service Script
+- Added Thermal Bin to Entry-Level SOC
+- Adjusted Tweaking Values
+- Improved Module Logging
+- Sound Mod Will Only Be Installed on AOSP Based Android 9 Rom (Device Specific)
+
+## BRAVO (1908312141)
+- Performance Improvements
+- Adjusted Some Tweaking Values
+- Fixed Some Settings That Didn't Get Applied
+- Added Thermals On Flagship SOC 
+- Added Module Logging
+- Added Better BT Libs
+- More... (Forgotten)
+
+## ALPHA (1908281710)
+- Initial Release
