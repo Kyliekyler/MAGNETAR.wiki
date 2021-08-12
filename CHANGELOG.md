@@ -1,8 +1,28 @@
 # Changelog
 <p align="center">
   <img src="https://github.com/Kyliekyler/MAGNETAR/blob/master/.github/logo.png">
-  Eliminate Lags and Throttling — Run Your Game Smoothly and Comfortably with No Substantial Performance Drops
+  Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
+
+## MIKE (2108121200)
+- Added ART Optimization
+- Added Configurable Auto Endurance+ Mode
+- Added Doze Optimization Profiles
+- Added RAM Management Profiles
+- Added Renderer Switcher
+- Added Ability To Restore Defaults
+- Added Fast Charge Toggler
+- Fixed Frequency Scaling
+- Fixed Dumpsys Error
+- Fixed Bubble Detection
+- Improved CLI
+- Improved Notifications
+- Improved Game Detection
+- Improved Engine Runtime
+- Improved Performance Optimization
+- Improved Endurance+ and Cooldown Mode
+- Improved Overall Stability
+- Miscellaneous Bug Fixes And Improvements
 
 ## LIMA (2105031710)
 - Added MAGNETAR CLI

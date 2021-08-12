@@ -1,7 +1,7 @@
 # Database
 <p align="center">
   <img src="https://github.com/Kyliekyler/MAGNETAR/blob/master/.github/logo.png">
-  Eliminate Lags and Throttling — Run Your Game Smoothly and Comfortably with No Substantial Performance Drops
+  Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
 ## Notes
@@ -18,15 +18,21 @@
 **Custom**
 > Apps that runs on specific mode specified by user will get listed here for MAGNETAR to check what will it do when the app was detected.
 
+**Refresh**
+> Refreshes static database.
+
 ## Usage
 ```
+magnetar -d [OPTION]
 magnetar --database [OPTION]
 
 Options:
   static
   dynamic
   custom
+  refresh
 
-Example:
+Examples:
+  magnetar -d refresh
   magnetar --database static
 ```

@@ -1,13 +1,29 @@
 # User
 <p align="center">
   <img src="https://github.com/Kyliekyler/MAGNETAR/blob/master/.github/logo.png">
-  Eliminate Lags and Throttling — Run Your Game Smoothly and Comfortably with No Substantial Performance Drops
+  Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
 ## Note
-- Shows user's active configuration.
+- Show or reset user configuration.
+
+## Description
+**View**
+> View current active user configuration.
+
+**Reset**
+> Reset MAGNETAR to its default configuration.
 
 ## Usage
 ```
-magnetar --user
+magnetar -u [OPTION]
+magnetar --user [OPTION]
+
+Options:
+  view
+  reset
+
+Examples:
+  magnetar -u view
+  magnetar --user reset
 ```

@@ -1,7 +1,7 @@
 # Per-App-Profiling
 <p align="center">
   <img src="https://github.com/Kyliekyler/MAGNETAR/blob/master/.github/logo.png">
-  Eliminate Lags and Throttling — Run Your Game Smoothly and Comfortably with No Substantial Performance Drops
+  Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
 ## Note
@@ -20,9 +20,10 @@ magnetar --database add [MODE] [PKG]
 magnetar --database delete [PKG]
 
 Modes:
-  endurance
-  balance
-  extreme
+  1 | endurance
+  2 | balance
+  3 | balance+
+  4 | extreme
 
 Package:
   com.package.name or package name keyword

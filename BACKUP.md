@@ -1,7 +1,7 @@
 # Backup
 <p align="center">
   <img src="https://github.com/Kyliekyler/MAGNETAR/blob/master/.github/logo.png">
-  Eliminate Lags and Throttling — Run Your Game Smoothly and Comfortably with No Substantial Performance Drops
+  Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
 ## Note
@@ -16,12 +16,14 @@
 
 ## Usage
 ```
+magnetar -b [OPTION]
 magnetar --backup [OPTION]
 
 Options:
   import
   export
 
-Example:
+Examples:
+  magnetar -b import
   magnetar --backup export
 ```

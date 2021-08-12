@@ -1,7 +1,7 @@
 # Logs
 <p align="center">
   <img src="https://github.com/Kyliekyler/MAGNETAR/blob/master/.github/logo.png">
-  Eliminate Lags and Throttling — Run Your Game Smoothly and Comfortably with No Substantial Performance Drops
+  Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
 ## Notes
@@ -20,6 +20,7 @@
 
 ## Usage
 ```
+magnetar --l [OPTION]
 magnetar --log [OPTION]
 
 Options:
@@ -27,6 +28,7 @@ Options:
   debug
   export
 
-Example:
+Examples:
+  magnetar -l export
   magnetar --log debug
 ```
