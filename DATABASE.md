@@ -12,14 +12,11 @@
 **Static**
 > Pre-detected app that'll run extreme mode on adaptive by default.
 
-**Dynamic**
-> When app got a high load and not listed on static database, dynamic database will kick in and automatically adds app to run on extreme mode until the loads go low enough and automatically gets removed too.
-
 **Custom**
-> Apps that runs on specific mode specified by user will get listed here for MAGNETAR to check what will it do when the app was detected.
+> Apps that runs on specific mode/renderer specified by user will get listed here for MAGNETAR to check what will it do when the app was detected.
 
 **Refresh**
-> Refreshes static database.
+> Refreshes database.
 
 ## Usage
 ```
@@ -28,7 +25,6 @@ magnetar --database [OPTION]
 
 Options:
   static
-  dynamic
   custom
   refresh
 

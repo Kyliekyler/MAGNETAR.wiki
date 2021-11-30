@@ -4,6 +4,24 @@
   Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
+## NOVEMBER (2111302240)
+- Implemented Machine Learning
+- Added Ability To Set Renderer Per App
+- Added Bug Reporting Feature
+- Fixed Config Bypassing
+- Fixed App Detection
+- Fixed Performance Issues On Endurance Mode
+- Improved Android 12 Compatibility
+- Improved Frequency Handling
+- Improved Cooldown Mode Experience
+- Improved Engine Runtime
+- Improved Game Detection
+- Improved Performance Optimization
+- Improved Overall Stability
+- Removed Backup Feature
+- Removed Dynamic Database
+- Miscellaneous Bug Fixes And Improvements
+
 ## MIKE (2108121200)
 - Added ART Optimization
 - Added Configurable Auto Endurance+ Mode
