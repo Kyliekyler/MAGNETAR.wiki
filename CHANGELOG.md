@@ -4,6 +4,31 @@
   Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
+## OSCAR (220701143)
+- Added Ability To Set Refresh-Rate Per App
+- Added Ability To Set Custom Resolution
+- Added Game Dashboard Optimization (Android 12+)
+- Added Initial Android 13 Support
+- Added Backup Feature
+- Added Game Utility Feature
+- Added Updater
+- Fixed CPU Frequency Handling
+- Fixed GPU Load Detection For Some MTK Devices
+- Fixed Heating Issues
+- Fixed App Detection
+- Fixed Renderer Changer On Reboot
+- Improved Bugreport Feature
+- Improved Machine Learning
+- Improved App Detection
+- Improved Engine Runtime
+- Improved Memory Management
+- Improved Performance Optimization
+- Improved Command Line Interface
+- Improved Overall Stability
+- Removed Support For Magisk v22 Or Lower
+- Command Changes, See ```magnetar --manual```
+- Miscellaneous Bug Fixes And Improvements
+
 ## NOVEMBER (2111302240)
 - Implemented Machine Learning
 - Added Ability To Set Renderer Per App

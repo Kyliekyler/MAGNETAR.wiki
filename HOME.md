@@ -4,31 +4,17 @@
   Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
-## Notes
-- Use terminal (e.g. Termux) to configure MAGNETAR.
-- Command must be executed with root permission: ```su```.
-- Triggering magnetar without any argument will show help by default.
-- Some of the options are not working on LIMA version, check ```magnetar --manual``` for more info.
+## What is MAGNETAR?
+MAGNETAR is an all-in-one kernel tweaker that aims to provide an optimal experience at every usage scenario for all devices rooted with magisk.
+It manages the device automatically with the help of Machine Learning to adapt on the user's usage.
+There's also a ton of features available to suite user's own preferences.
 
-## Description
-**Help**
-> General commands help.
+### Features:
+Advanced Kernel Tweaking - This includes automatic frequency handling, CPU and GPU boosting, ability to set per-app customizations like modes,
+renderer and even refresh-rate, RAM management, disable or enable thermals, set custom resolution, and so much more...
 
-**Manual**
-> In-depth explanation of commands in terminal.
+### Quick Links
+- [[Changelog]]
+- [[FAQs]]
 
-## Usage
-```
-mag [OPTION]
-magne [OPTION]
-magnetar [OPTION]
-
-Options:
-  --help
-  --manual
-
-Examples:
-  mag --help
-  magne --manual
-  magnetar
-```
+**Note:** Using MAGNETAR may require you to have some basic terminal knowledge to set it up as your liking.
