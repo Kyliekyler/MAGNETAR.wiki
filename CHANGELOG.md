@@ -4,7 +4,13 @@
   Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
-## OSCAR (220701143)
+## OSCAR HOTFIX (220712040)
+- Fixed Refresh-Rate Locking
+- Fixed MIUI Per-App Refresh-Rate Compatibility (Maybe Some Other OEM ROMs Too)
+- Fixed Null App Detection
+- Improved Refresh-Rate Selection Logic
+
+## OSCAR (220701055)
 - Added Ability To Set Refresh-Rate Per App
 - Added Ability To Set Custom Resolution
 - Added Game Dashboard Optimization (Android 12+)
@@ -91,7 +97,7 @@
 - Optimized Endurance+ and Cooldown Mode
 - Miscellaneous Bug Fixes and Improvements
 
-## KILO (2101290110)
+## KILO HOTFIX (2101290110)
 - Fixed Bootloop Issues
 - Fixed Looping Balance/Balance+ Mode
 
@@ -197,7 +203,7 @@
 - Updated Conflict Library
 - Stability Improvements
 
-## GOLF (2004020115)
+## GOLF HOTFIX (2004020115)
 - Hotfix
   - Fixed Stucked Module
 - A Bit Faster Module Logging
@@ -223,13 +229,13 @@
 - Removed Unnecessary Script
 - Various Bug Fixes & Improvements
 
-## FOXTROT (1910121000)
+## FOXTROT HOTFIX (1910121000)
 - Various Important Bug Fix
 
-## FOXTROT (1910112244)
+## FOXTROT HOTFIX (1910112244)
 - Fixed After-Reboot-Execution
 
-## FOXTROT (1910111955)
+## FOXTROT HOTFIX (1910111955)
 - Fixed .MAGNE.BIN Path Detection
 
 ## FOXTROT (1910111550)
