@@ -4,6 +4,13 @@
   Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
+## OSCAR HOTFIX (220731055)
+- Added Magisk Log On Bugreport
+- Fixed Typographical Error
+- Fixed Machine Learning Over Processing
+- Fixed Magisk Being Detected
+- Miscellaneous Changes
+
 ## OSCAR HOTFIX (220712040)
 - Fixed Refresh-Rate Locking
 - Fixed MIUI Per-App Refresh-Rate Compatibility (Maybe Some Other OEM ROMs Too)
