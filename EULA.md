@@ -22,7 +22,7 @@ You may install MAGNETAR software on a device under your control. You are respon
 You are not allowed to:
 
 - Reproduce, duplicate, distribute, resell, or otherwise exploit the program for commercial gain.
-- Edit, edit, modify, adapt, translate, or otherwise change the entire or any portion of the program, nor allow the entire or any part of the software to be merged with or become integrated in any other software, nor seek to decompile, disassemble, or reverse engineer the software.
+- Edit, modify, adapt, translate, or otherwise change the entire or any portion of the program, nor allow the entire or any part of the software to be merged with or become integrated in any other software, nor seek to decompile, disassemble, or reverse engineer the software.
 - Allow any third party to utilize the program on their behalf or for their advantage.
 - Use the program in any way that violates any local, national, or international law.
 - Use the program for any purpose that the product's author considers a violation of this EULA agreement.
