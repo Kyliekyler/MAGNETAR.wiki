@@ -7,9 +7,9 @@
 
 ## Registration
 
-You must purchase MAGNETAR+ for $3.00 and generate your secure key by flashing a MAGNETAR PAPA version or higher and running the `magnetar —key generate` command.
+You must purchase MAGNETAR+ for $3.00 and generate your secure key by flashing a MAGNETAR PAPA version or higher and running the `magnetar --key generate` command.
 
-It should be noted that a single registration only registers one device.
+It should be noted that a single registration only registers one device. Changing the operating system and/or formatting data will not invalidate the key, but if it fails to verify, we may re-add the key and replace the old key.
 
 Once you've completed the payment transaction, send the receipt and key to [Kyliekyler](https://telegram.dog/Kyliekyler) so that you can be added to the MAGNETAR+ group.
 
