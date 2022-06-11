@@ -1,0 +1,24 @@
+# MAGNEPEDIA
+
+<p align="center">
+  <img src="https://github.com/Kyliekyler/MAGNETAR/blob/master/.github/logo.png">
+  Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
+</p>
+
+## Registration
+
+You must purchase MAGNETAR+ for $3.00 and generate your secure key by flashing a MAGNETAR PAPA version or higher and running the `magnetar —key generate` command.
+
+Once you've completed the payment transaction, send the receipt and key to [Kyliekyler](https://telegram.dog/Kyliekyler) so that you can be added to the MAGNETAR+ group.
+
+You can ask one of the admins in [MAGNETAR](https://telegram.dog/MAGNETARCHAT) for help.
+
+### Payment Mode
+
+[PayPal](https://paypal.me/alquiogue) is the preferred payment method, but other payment methods may be used depending on service availability.
+
+If PayPal is unavailable, contact [Kyliekyler](https://telegram.dog/Kyliekyler) to discuss other payment methods.
+
+## Termination
+
+We may terminate or suspend access to MAGNETAR+ immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms in the \[\[EULA\]\].

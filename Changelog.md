@@ -1,23 +1,16 @@
-# Changelog
+# MAGNEPEDIA
+
 <p align="center">
   <img src="https://github.com/Kyliekyler/MAGNETAR/blob/master/.github/logo.png">
   Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
 </p>
 
-## OSCAR HOTFIX (220731055)
-- Added Magisk Log On Bugreport
-- Fixed Typographical Error
-- Fixed Machine Learning Over Processing
-- Fixed Magisk Being Detected
-- Miscellaneous Changes
+## Changelog
 
-## OSCAR HOTFIX (220712040)
-- Fixed Refresh-Rate Locking
-- Fixed MIUI Per-App Refresh-Rate Compatibility (Maybe Some Other OEM ROMs Too)
-- Fixed Null App Detection
-- Improved Refresh-Rate Selection Logic
+The purpose of this page is to give you all information about what has been changed, added, and/or removed in MAGNETAR.
 
-## OSCAR (220701055)
+## OSCAR (220731055)
+
 - Added Ability To Set Refresh-Rate Per App
 - Added Ability To Set Custom Resolution
 - Added Game Dashboard Optimization (Android 12+)
@@ -39,10 +32,11 @@
 - Improved Command Line Interface
 - Improved Overall Stability
 - Removed Support For Magisk v22 Or Lower
-- Command Changes, See ```magnetar --manual```
+- Command Changes, See `magnetar --manual`
 - Miscellaneous Bug Fixes And Improvements
 
 ## NOVEMBER (2111302240)
+
 - Implemented Machine Learning
 - Added Ability To Set Renderer Per App
 - Added Bug Reporting Feature
@@ -61,6 +55,7 @@
 - Miscellaneous Bug Fixes And Improvements
 
 ## MIKE (2108121200)
+
 - Added ART Optimization
 - Added Configurable Auto Endurance+ Mode
 - Added Doze Optimization Profiles
@@ -81,6 +76,7 @@
 - Miscellaneous Bug Fixes And Improvements
 
 ## LIMA (2105031710)
+
 - Added MAGNETAR CLI
 - Added MAGNEPEDIA (Wiki)
 - Added Auto Config Backup and Restore
@@ -104,11 +100,8 @@
 - Optimized Endurance+ and Cooldown Mode
 - Miscellaneous Bug Fixes and Improvements
 
-## KILO HOTFIX (2101290110)
-- Fixed Bootloop Issues
-- Fixed Looping Balance/Balance+ Mode
+## KILO (2101290110)
 
-## KILO (2101282050)
 - Proper Android 11 Support
 - Compiled w/ Clang 11
   - O3 Optimization Flag Enabled
@@ -119,7 +112,7 @@
     ```
     Command:
       setprop magnetar <integer>
-    
+
     Modes:
       0 = Adaptive Mode
       1 = Endurance Mode
@@ -141,6 +134,7 @@
 - Various Bug Fixes & Stability Improvements
 
 ## JULIET (2010052351)
+
 - Added Android 11 Support
 - Compiled w/ Clang 10.0.1
   - O3 Optimization Enabled
@@ -158,6 +152,7 @@
 - Various Bug Fixes & Stability Improvements
 
 ## INDIA (2006121454)
+
 - Added Config Backup
   - Restores Default Config On Uninstall
 - Added Error Logger
@@ -171,6 +166,7 @@
 - Various Bug Fixes
 
 ## HOTEL (2005050000)
+
 - Compiled w/ GCC 9
   - LTO & O3 Optimization Enabled
 - All Tweaks Updated
@@ -210,14 +206,10 @@
 - Updated Conflict Library
 - Stability Improvements
 
-## GOLF HOTFIX (2004020115)
-- Hotfix
-  - Fixed Stucked Module
-- A Bit Faster Module Logging
+## GOLF (2004020115)
 
-## GOLF (2004012304)
 - Introduction of Modes
-  - Adaptive 
+  - Adaptive
   - Idle
   - Moderate
   - Performance
@@ -236,16 +228,8 @@
 - Removed Unnecessary Script
 - Various Bug Fixes & Improvements
 
-## FOXTROT HOTFIX (1910121000)
-- Various Important Bug Fix
+## FOXTROT (1910121000)
 
-## FOXTROT HOTFIX (1910112244)
-- Fixed After-Reboot-Execution
-
-## FOXTROT HOTFIX (1910111955)
-- Fixed .MAGNE.BIN Path Detection
-
-## FOXTROT (1910111550)
 - Anti-Kang Parameters
 - Fully Rewritten For Efficiency
 - Not Forcing Config To Avoid Conflicts
@@ -257,7 +241,7 @@
 - Much Better Temps
 - Removed SoundFX
 - Updated Props
-- Compiled With Clang 
+- Compiled With Clang
   - 32bit and 64bit SOC Support
 - All New Logging System
   - Detailed Logging
@@ -272,8 +256,9 @@
 - EAS / HMP Tuning
 - Better Color Adjustment
 - More...
-  
+
 ## ECHO (1909230945)
+
 - Various Adjustments
 - Smoother Performance
 - Added SD855 Support
@@ -296,6 +281,7 @@
 - Increased Override Time To 3mins After Boot
 
 ## DELTA (1909191327)
+
 - Support for All Devices Using QComm Snapdragon SOC
 - Improved System Speed
 - Improved App Launch Speed
@@ -308,6 +294,7 @@
 - Cleanup and Optimizations
 
 ## CHARLIE (1909101057)
+
 - Performance Improvements
 - Proper Android 10 Support
 - Updated Props
@@ -319,13 +306,15 @@
 - Sound Mod Will Only Be Installed on AOSP Based Android 9 Rom (Device Specific)
 
 ## BRAVO (1908312141)
+
 - Performance Improvements
 - Adjusted Some Tweaking Values
 - Fixed Some Settings That Didn't Get Applied
-- Added Thermals On Flagship SOC 
+- Added Thermals On Flagship SOC
 - Added Module Logging
 - Added Better BT Libs
 - More... (Forgotten)
 
 ## ALPHA (1908281710)
+
 - Initial Release
