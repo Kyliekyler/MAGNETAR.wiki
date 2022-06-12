@@ -23,7 +23,7 @@ If PayPal is unavailable, contact [Kyliekyler](https://telegram.dog/Kyliekyler) 
 
 ### Key Verification
 
-Verifying the key is a one-time process per device registration. As previously stated, MAGNETAR PAPA and/or newer are required for the key to be produced by executing `magnetar --key generate` on the terminal; after completed, the key may be verified with `magnetar --key verify`
+The key verification process is performed just once per device registration. MAGNETAR PAPA and/or newer are required to generate the key by typing `magnetar --key generate` into the terminal; once completed, the key must be sent to [Kyliekyler](https://telegram.dog/Kyliekyler) and wait for it to be added to the registered user list before being verified with `magnetar --key verify`.
 
 ## Termination
 
