@@ -63,11 +63,11 @@ magnetar --art profile speed-profile
 
 - Export
 
-> Back up your configuration in the MAGNETAR folder on your internal storage.
+  > Back up your configuration in the MAGNETAR folder on your internal storage.
 
 - Import
 
-> Select and restore your backup; all of your previous data will be restored.
+  > Select and restore your backup; all of your previous data will be restored.
 
 Example Usages:
 
@@ -125,23 +125,23 @@ magnetar --database reset renderer
 
 - Default
 
-> Device default doze profile.
+  > Device default doze profile.
 
 - Light
 
-> A light doze profile that has no effect on normal usage.
+  > A light doze profile that has no effect on normal usage.
 
 - Moderate
 
-> In exchange for a little more saving, notification can be slightly delayed.
+  > In exchange for a little more saving, notification can be slightly delayed.
 
 - Aggressive
 
-> System checks and processes will be delayed to allow for deeper device sleep.
+  > System checks and processes will be delayed to allow for deeper device sleep.
 
 - Extreme
 
-> Prioritizes power savings with a significant impact on background tasks.
+  > Prioritizes power savings with a significant impact on background tasks.
 
 Example Usage:
 
@@ -465,7 +465,7 @@ magnetar --renderer unset <com.package.name>
 
 > MAGNETAR allows you to rescale your device's resolution to be lower, freeing up GPU resources for improved game performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it.
 
-- 50-100%
+- 50-100
 
   > Select a percentage for device resolution; 100% will set your device's native screen resolution.
 

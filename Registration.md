@@ -21,6 +21,10 @@ You can ask one of the admins in [MAGNETAR](https://telegram.dog/MAGNETARCHAT) f
 
 If PayPal is unavailable, contact [Kyliekyler](https://telegram.dog/Kyliekyler) to discuss other payment methods.
 
+### Key Verification
+
+Verifying the key is a one-time process per device registration. As previously stated, MAGNETAR PAPA and/or newer are required for the key to be produced by executing `magnetar --key generate` on the terminal; after completed, the key may be verified with `magnetar --key verify`
+
 ## Termination
 
 We may terminate or suspend access to MAGNETAR+ immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms in the \[\[EULA\]\].
