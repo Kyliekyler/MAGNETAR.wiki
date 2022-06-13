@@ -78,7 +78,7 @@ magnetar --backup export
 
 ## 🐞 | Bugreport
 
-> MAGNETAR allows you to send a bugreport directly from its CLI; however, you must have an active internet connection to send the file to the [bugreport channel](t.me/MAGNETARBUGREPORT).
+> MAGNETAR allows you to send a bugreport directly from its CLI; however, you must have an active internet connection to send the file to the [bugreport channel](https://telegram.dog/MAGNETARBUGREPORT).
 
 Example Usage:
 
@@ -397,7 +397,7 @@ magnetar --ram dynamic
 
   > Synchronize with the current refresh-rate of the device.
 
-- Interger (According to device refresh-rates)
+- Integer (According to device refresh-rates)
 
   > Sets an application's refresh rate. This option may also be available for dynamic refresh-rate.
 
