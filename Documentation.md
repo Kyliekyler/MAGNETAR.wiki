@@ -530,7 +530,7 @@ magnetar --thermal enable
 
 ## 🌡️ | Threshold
 
-> With MAGNETAR, you can adjust the threshold to delay or advance cooldown mode activation. This only allows for a temperature range of 38-48 degrees Celsius.
+> With MAGNETAR, you may alter the threshold to postpone or advance cooldown mode activation. This only allows for a temperature range of 38-48 degrees Celsius, and while charging, the base threshold is subtracted by 3.
 
 - 38-48
   > The threshold value at which MAGNETAR's cooldown mode feature is activated.
