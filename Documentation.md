@@ -327,7 +327,7 @@ magnetar --mode balance+
 Adding:
 
 ```
-magnetar --mode set <mode> <com.package.name>
+magnetar --mode set <profile> <com.package.name>
 ```
 
 Removing:
@@ -391,20 +391,46 @@ magnetar --preload unload <com.package.name>
 
 ## 🗄️ | RAM
 
-> MAGNETAR gives you the option of managing your memory in a static or dynamic manner. The dynamic option, on the other hand, does not work on kernels that use SLMK.
-
-- Static
-
-  > Balanced memory management based on actual device RAM.
+> MAGNETAR gives you the option of managing your RAM in a variety of ways. This can also be set per application, but only if you are registered with MAGNETAR+.
 
 - Dynamic
 
   > Improves overall RAM management based on how much RAM is currently in use.
 
+- Balance
+
+  > Balanced memory management based on actual device RAM.
+
+- Light
+
+  > Non-aggressive memory management that is suitable for multitasking.
+
+- Moderate
+
+  > Balance-like but with more aggressive memory management.
+
+- Aggressive
+
+  > Aggressive memory management that closes background tasks more frequently.
+
 Example Usage:
 
 ```
 magnetar --ram dynamic
+```
+
+### Profiling
+
+Adding:
+
+```
+magnetar --ram set <profile> <com.package.name>
+```
+
+Removing:
+
+```
+magnetar --ram unset <com.package.name>
 ```
 
 ## 📱 | Refresh-rate
@@ -438,7 +464,7 @@ magnetar --refresh-rate sync
 Adding:
 
 ```
-magnetar --refresh-rate set <refresh-rate> <com.package.name>
+magnetar --refresh-rate set <profile> <com.package.name>
 ```
 
 Removing:
@@ -478,7 +504,7 @@ magnetar --renderer skiagl
 Adding:
 
 ```
-magnetar --renderer set <renderer> <com.package.name>
+magnetar --renderer set <profile> <com.package.name>
 ```
 
 Removing:
