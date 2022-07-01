@@ -303,7 +303,7 @@ magnetar --log export
 - Extreme
 
   > In this mode, the CPU frequency limiter is removed, and the GPU frequency is increased by 60% to maintain good quality performance suitable for heavy tasks and/or games at the expense of battery life.
-  
+
 - Game
 
   > In this mode, the CPU frequency limitation is disabled, input boost frequencies are set to maximum, and the GPU frequency is also set to maximum to maintain superb gaming performance at the expense of battery life. This option is not available through CLI, however it will be activated automatically in adaptive mode when playing games for basic users. Only MAGNETAR+ users have the ability to lock and/or configure per-app game mode.
@@ -372,12 +372,15 @@ magnetar --powersave 25
 > You can preload applications in physical RAM with MAGNETAR, which accelerates read speeds. MAGNETAR+ is necessary for this feature to function.
 
 - Load
+
   > Loads the application into the RAM.
-  
+
 - Reload
+
   > Reloads every previously loaded application into RAM.
-  
+
 - Unload
+
   > Unload the preloaded application from RAM.
 
 Example Usage:
@@ -556,7 +559,7 @@ magnetar --threshold 45
 - Beta
 
   > Switch updates channel to beta.
-  
+
 - Canary
 
   > Switch updates channel to canary. Switching to canary channel requires MAGNETAR+.
