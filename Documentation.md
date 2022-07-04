@@ -219,7 +219,7 @@ Example Usage:
 magnetar --kcal obsidian
 ```
 
-### Profiling
+### 📋 | Profiling
 
 Adding:
 
@@ -322,7 +322,7 @@ Example Usage:
 magnetar --mode balance+
 ```
 
-### Profiling
+### 📋 | Profiling
 
 Adding:
 
@@ -367,7 +367,7 @@ Example Usage:
 magnetar --powersave 25
 ```
 
-## ⌛ | PRELOAD
+## ⌛ | Preload
 
 > You can preload applications in physical RAM with MAGNETAR, which accelerates read speeds. MAGNETAR+ is necessary for this feature to function.
 
@@ -419,7 +419,7 @@ Example Usage:
 magnetar --ram dynamic
 ```
 
-### Profiling
+### 📋 | Profiling
 
 Adding:
 
@@ -459,7 +459,7 @@ Example Usage:
 magnetar --refresh-rate sync
 ```
 
-### Profiling
+### 📋 | Profiling
 
 Adding:
 
@@ -499,7 +499,7 @@ Example Usage:
 magnetar --renderer skiagl
 ```
 
-### Profiling
+### 📋 | Profiling
 
 Adding:
 
@@ -572,11 +572,11 @@ magnetar --threshold 45
 
 ## 🔄 | Update
 
-> MAGNETAR allows you to check or switch between stable and beta update channels.
+> MAGNETAR allows you to install/check updates and switch between stable, beta, and canary update channels. However, only MAGNETAR+ users can install the update from the CLI and switch to the canary channel.
 
 - Check
 
-  > To keep an eye out for MAGNETAR updates.
+  > To get the latest MAGNETAR updates.
 
 - Stable
 
