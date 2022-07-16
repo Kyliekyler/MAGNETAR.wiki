@@ -13,11 +13,11 @@ The purpose of this page is to give you all information about MAGNETAR.
 
 > MAGNETAR employs a machine learning algorithm to improve overall user experience by adapting how things are set and/or controlled based on how users interact with the device.
 
-- Train
+- `train`
 
   > Begin force training of the algorithm; this command may take some time to execute depending on how much data is already on the device.
 
-- Reset
+- `reset`
 
   > Reset machine learning data; this command will erase learn rates and may result in incorrect adaptation based on user usage after resetting. Keep in mind that the longer you use MAGNETAR, the better you will become at adapting; resetting will return you to the beginning.
 
@@ -32,23 +32,23 @@ magnetar --ai reset
 
 > ART performs better than JIT (just-in-time) compilation into bytecode because it uses AOT (ahead-of-time) compilation into native code. ART can be configured to perform this optimization in a variety of ways.
 
-- Optimize
+- `optimize`
 
   > Run the background dexopt job; this command will optimize the background dexopt job, which may take some time to complete.
 
-- Profile
+- `profile`
 
   > Recompile native app code to specific profiles; this command requires MAGNETAR+ to function. This allows the user to select optimization profiles such as the ones listed below:
 
-  - balance
-  - everything
-  - everything-profile
-  - size
-  - size-profile
-  - space
-  - space-profile
-  - speed
-  - speed-profile
+  - `balance`
+  - `everything`
+  - `everything-profile`
+  - `size`
+  - `size-profile`
+  - `space`
+  - `space-profile`
+  - `speed`
+  - `speed-profile`
 
 Exanple Usages:
 
@@ -61,11 +61,11 @@ magnetar --art profile speed-profile
 
 > MAGNETAR allows the user to save a backup of all configuration settings.
 
-- Export
+- `export`
 
   > Back up your configuration in the MAGNETAR folder on your internal storage.
 
-- Import
+- `import`
 
   > Select and restore your backup; all of your previous data will be restored.
 
@@ -90,26 +90,30 @@ magnetar --bugreport
 
 > MAGNETAR allows you to manage and view saved data for per-app profiles such as renderer, refresh rate, kcal, and others...
 
-- Custom
+- `custom`
 
   > View the custom profiles you've created.
 
-- Static
+- `static`
 
   > Find out which games MAGNETAR might be able to detect automatically on your device.
 
-- Refresh
+- `refresh`
 
   > Updates the static database app list; use this command if you want MAGNETAR to detect a newly installed app.
 
-- Reset
+- `reset`
 
   > Delete all or specific databases, such as the ones listed below:
 
-  - Mode
-  - KCAL
-  - Refresh-rate
-  - Renderer
+  - `mode`
+  - `kcal`
+  - `preload`
+  - `ram`
+  - `refresh-rate`
+  - `renderer`
+  - `thermal`
+  - `threshold`
 
 Example Usages:
 
@@ -123,23 +127,23 @@ magnetar --database reset renderer
 
 > In doze mode, the system tries to save battery life by limiting app access to network and CPU-intensive services. It also prevents apps from connecting to the network and postpones their jobs, syncs, and standard alarms. With MAGNETAR, you can choose a preset profile to help you restrict apps with varying intensities, as shown below:
 
-- Default
+- `default`
 
   > Device default doze profile.
 
-- Light
+- `light`
 
   > A light doze profile that has no effect on normal usage.
 
-- Moderate
+- `moderate`
 
   > In exchange for a little more saving, notification can be slightly delayed.
 
-- Aggressive
+- `aggressive`
 
   > System checks and processes will be delayed to allow for deeper device sleep.
 
-- Extreme
+- `extreme`
 
   > Prioritizes power savings with a significant impact on background tasks.
 
@@ -153,11 +157,11 @@ magnetar --doze aggressive
 
 > Allows compatible kernels to enable or disable the force fast charging feature; enabling this feature may cause the device to overheat due to the faster charging speed.
 
-- Enable
+- `enable`
 
   > Enable the fast charging feature.
 
-- Disable
+- `disable`
 
   > Disable the fast charging feature.
 
@@ -171,11 +175,11 @@ magnetar --fastcharge disable
 
 > MAGNETAR enables a game dashboard-like experience for a more immersive gaming experience.
 
-- Enable
+- `enable`
 
   > Enable DND and disable automatic brightness while playing games.
 
-- Disable
+- `disable`
 
   > Turn off this feature completely.
 
@@ -189,27 +193,27 @@ magnetar --game enable
 
 > With MAGNETAR, you can select different color profiles for your device's screen or even set them per application. To function, this feature requires MAGNETAR+.
 
-- Default
+- `default`
 
   > Make use of the device's standard color profile.
 
-- Coffee
+- `coffee`
 
   > Coffee-colored color profile.
 
-- Cozy
+- `cozy`
 
   > A nice looking warm color profile.
 
-- Lucid
+- `lucid`
 
   > Improved color profile for a more appealing appearance.
 
-- Nostalgia
+- `nostalgia`
 
   > A saturated color profile from an early version of MAGNETAR.
 
-- Obsidian
+- `obsidian`
 
   > Deep color profile with a slight saturation boost.
 
@@ -219,7 +223,7 @@ Example Usage:
 magnetar --kcal obsidian
 ```
 
-### 📋 | Profiling
+### ✏️ | Profiling
 
 Adding:
 
@@ -237,11 +241,11 @@ magnetar --kcal unset <com.package.name>
 
 > MAGNETAR allows you to generate a secure key that will be used when you register for MAGNETAR+.
 
-- Generate
+- `generate`
 
   > This option has two modes; providing an argument results in key generation from the input.
 
-- Verify
+- `verify`
 
   > Check the status of user verification, whether it is a basic or MAGNETAR+ user.
 
@@ -257,15 +261,15 @@ magnetar --key verify
 
 > MAGNETAR lets you view and/or export logs as needed.
 
-- Activity
+- `activity`
 
   > Displays user activity logs.
 
-- Debug
+- `debug`
 
   > Display the debug log, which is displayed whenever MAGNETAR encounters an error while setting something on your device.
 
-- Export
+- `export`
 
   > Save logs to the MAGENTAR folder on internal storage.
 
@@ -280,39 +284,39 @@ magnetar --log export
 
 > MAGNETAR enables you to run and/or configure modes per application. Cooldown and sleep modes, for example, cannot be overridden.
 
-- Adaptive (Recommended)
+- `adaptive` (Recommended)
 
   > This mode employs MAGNETAR's machine learning and includes all available modes; it will dynamically adjust device tuning as the ML predicts the best mode for the scenario.
 
-- Endurance+
+- `endurance+`
 
   > This mode reduces CPU frequencies by 20% and GPU frequencies by 40%, favoring battery life over performance and giving you an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
 
-- Endurance
+- `endurance`
 
   > This mode reduces CPU and GPU frequencies by about 15% and 40%, respectively, allowing you to gain an extra screen on time at the expense of performance.
 
-- Balance
+- `balance`
 
   > This mode reduces CPU frequencies by about 10% and GPU frequencies by 20%, giving you just enough performance while saving battery life.
 
-- Balance+
+- `balance+`
 
   > This mode will still reduce frequencies by 5% while increasing GPU frequencies by about 40%, enough to handle heavy tasks but not all the way through.
 
-- Extreme
+- `extreme`
 
   > In this mode, the CPU frequency limiter is removed, and the GPU frequency is increased by 60% to maintain good quality performance suitable for heavy tasks and/or games at the expense of battery life.
 
-- Game
+- `game`
 
   > In this mode, the CPU frequency limitation is disabled, input boost frequencies are set to maximum, and the GPU frequency is also set to maximum to maintain superb gaming performance at the expense of battery life. This option is not available through CLI, however it will be activated automatically in adaptive mode when playing games for basic users. Only MAGNETAR+ users have the ability to lock and/or configure per-app game mode.
 
-- Cooldown
+- `cooldown`
 
   > This mode will gradually reduce performance; the longer it is active, the lower the performance you will receive to prevent the device from overheating. This action can be accelerated or delayed by lowering or raising the threshold value and/or when the device is being charged.
 
-- Sleep
+- `sleep`
 
   > This mode will be active after the device has gone to sleep, which will perform other maintenance tasks before pausing MAGNETAR's processes, which will resume once the device is activated again.
 
@@ -322,7 +326,7 @@ Example Usage:
 magnetar --mode balance+
 ```
 
-### 📋 | Profiling
+### ✏️ | Profiling
 
 Adding:
 
@@ -340,11 +344,11 @@ magnetar --mode unset <com.package.name>
 
 > You can disable or enable MAGNETAR's notification service.
 
-- Enable
+- `enable`
 
   > Turn on notification service.
 
-- Disable
+- `disable`
 
   > Turn of notification service.
 
@@ -358,7 +362,7 @@ magnetar --notification disable
 
 > With MAGNETAR, you can set an automatic power saver between 0 and 50 percent battery capacity.
 
-- 0-50
+- `0-50`
   > A value between 1 and 50 tells MAGNETAR when to enable endurance+ mode and overrides other modes. If set to 0, this functionality is disabled.
 
 Example Usage:
@@ -371,15 +375,15 @@ magnetar --powersave 25
 
 > You can preload applications in physical RAM with MAGNETAR, which accelerates read speeds. MAGNETAR+ is necessary for this feature to function.
 
-- Load
+- `load`
 
   > Loads the application into the RAM.
 
-- Reload
+- `reload`
 
   > Reloads every previously loaded application into RAM.
 
-- Unload
+- `unload`
 
   > Unload the preloaded application from RAM.
 
@@ -393,23 +397,23 @@ magnetar --preload unload <com.package.name>
 
 > MAGNETAR gives you the option of managing your RAM in a variety of ways. This can also be set per application, but only if you are registered with MAGNETAR+.
 
-- Dynamic
+- `dynamic`
 
   > Improves overall RAM management based on how much RAM is currently in use.
 
-- Balance
+- `balance`
 
   > Balanced memory management based on actual device RAM.
 
-- Light
+- `light`
 
   > Non-aggressive memory management that is suitable for multitasking.
 
-- Moderate
+- `moderate`
 
   > Balance-like but with more aggressive memory management.
 
-- Aggressive
+- `aggressive`
 
   > Aggressive memory management that closes background tasks more frequently.
 
@@ -419,7 +423,7 @@ Example Usage:
 magnetar --ram dynamic
 ```
 
-### 📋 | Profiling
+### ✏️ | Profiling
 
 Adding:
 
@@ -437,19 +441,19 @@ magnetar --ram unset <com.package.name>
 
 > MAGNETAR allows you to customize the refresh rate for each application. This is not applicable to devices that do not support multiple screen refresh rates. This option can also be synchronized, enabled, and disabled.
 
-- Enable
+- `enable`
 
   > Enables the refresh-rate manager.
 
-- Disable
+- `disable`
 
   > Disables the refresh-rate manager.
 
-- Sync
+- `sync`
 
   > Synchronize with the current refresh-rate of the device.
 
-- Integer (According to device refresh-rates)
+- `integer` (According to device refresh-rates)
 
   > Sets an application's refresh rate. This option may also be available for dynamic refresh-rate.
 
@@ -459,7 +463,7 @@ Example Usage:
 magnetar --refresh-rate sync
 ```
 
-### 📋 | Profiling
+### ✏️ | Profiling
 
 Adding:
 
@@ -477,19 +481,19 @@ magnetar --refresh-rate unset <com.package.name>
 
 > MAGNETAR allows you to configure the renderer, even per application. It can also be turned off.
 
-- OpenGL
+- `opengl`
 
   > This renderer is primarily set as the default for Android, providing balanced performance between 2D and 3D rendering.
 
-- SkiaGL
+- `skiagl`
 
   > This renderer performs better in 2D but not in 3D screen element rendering.
 
-- Vulkan
+- `vulkan`
 
   > This renderer will perform better at 3D rendering, giving you an advantage in the 3D space that is commonly used in games, but 2D rendering will be inferior to SkiaGL and OpenGL.
 
-- Disable
+- `disable`
 
   > Disable renderer manager; setting another renderer activates renderer manager again.
 
@@ -499,7 +503,7 @@ Example Usage:
 magnetar --renderer skiagl
 ```
 
-### 📋 | Profiling
+### ✏️ | Profiling
 
 Adding:
 
@@ -517,19 +521,19 @@ magnetar --renderer unset <com.package.name>
 
 > MAGNETAR allows you to rescale your device's resolution to be lower, freeing up GPU resources for improved game performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it.
 
-- 50-100
+- `50-100`
 
   > Select a percentage for device resolution; 100% will set your device's native screen resolution.
 
-- Disable
+- `disable`
 
   > Disable resolution manager; setting resolution will re-enable it.
 
-- Sync
+- `sync`
 
   > Synchronize your DPI to allow MAGNETAR to rescale the resolution as it appears on your screen.
 
-- Fix
+- `fix`
 
   > Resolves UI and in-app elements that break after changing resolution.
 
@@ -541,13 +545,13 @@ magnetar --resolution 69
 
 ## 🔥 | Thermal
 
-> You can disable or enable system thermals with MAGNETAR. Disabling may improve performance, but the phone may heat up faster and degrade battery life faster over time. Additionally, disabling thermals will not disable MAGNETAR cooldown mode for safety reasons.
+> You can disable or enable system thermals with MAGNETAR. Disabling may improve performance, but the phone may heat up faster and degrade battery life faster over time. Additionally, disabling thermals will not disable MAGNETAR cooldown mode for safety reasons. This option can also be set per application; however it is only available for MAGNETAR+ users.
 
-- Enable
+- `enable`
 
   > Turns on system thermals and, if applicable, custom thermals.
 
-- Disable
+- `disable`
 
   > Disable and override thermals.
 
@@ -557,11 +561,25 @@ Example Usage:
 magnetar --thermal enable
 ```
 
+### ✏️ | Profiling
+
+Adding:
+
+```
+magnetar --thermal set <profile> <com.package.name>
+```
+
+Removing:
+
+```
+magnetar --thermal unset <com.package.name>
+```
+
 ## 🌡️ | Threshold
 
-> With MAGNETAR, you may alter the threshold to postpone or advance cooldown mode activation. This only allows for a temperature range of 38-48 degrees Celsius, and while charging, the base threshold is subtracted by 3.
+> With MAGNETAR, you may alter the threshold to postpone or advance cooldown mode activation. This only allows for a temperature range of 38-48 degrees Celsius, and while charging, the base threshold is subtracted by 3. This option can also be set per application; however it is only available for MAGNETAR+ users.
 
-- 38-48
+- `38-48`
   > The threshold value at which MAGNETAR's cooldown mode feature is activated.
 
 Example Usage:
@@ -570,23 +588,37 @@ Example Usage:
 magnetar --threshold 45
 ```
 
+### ✏️ | Profiling
+
+Adding:
+
+```
+magnetar --threshold set <profile> <com.package.name>
+```
+
+Removing:
+
+```
+magnetar --threshold unset <com.package.name>
+```
+
 ## 🔄 | Update
 
 > MAGNETAR allows you to install/check updates and switch between stable, beta, and canary update channels. However, only MAGNETAR+ users can install the update from the CLI and switch to the canary channel.
 
-- Check
+- `check`
 
   > To get the latest MAGNETAR updates.
 
-- Stable
+- `stable`
 
   > Switch updates channel to stable.
 
-- Beta
+- `beta`
 
   > Switch updates channel to beta.
 
-- Canary
+- `canary`
 
   > Switch updates channel to canary. Switching to canary channel requires MAGNETAR+.
 
@@ -600,11 +632,11 @@ magnetar --update check
 
 > You can check and manage user configurations with MAGNETAR.
 
-- View
+- `view`
 
   > Show the MAGNETAR configuration.
 
-- Reset
+- `reset`
 
   > Clear all MAGNETAR configuration.
 
