@@ -9,6 +9,19 @@
 
 The purpose of this page is to give you all information about MAGNETAR.
 
+## 🔘 | Initialization
+
+> MAGNETAR requires root privileges to operate. Before entering any MAGNETAR CLI commands, the user must first grant root permission to the terminal emulator using the `su` command. Example commands that are executed under `#` prefix are executed with root permission.
+
+Example Usages:
+
+```
+$ su
+# magnetar --help
+
+$ su -c magnetar --manual
+```
+
 ## 🧠 | AI
 
 > MAGNETAR employs a machine learning algorithm to improve overall user experience by adapting how things are set and/or controlled based on how users interact with the device.
@@ -24,8 +37,8 @@ The purpose of this page is to give you all information about MAGNETAR.
 Example Usages:
 
 ```
-magnetar --ai train
-magnetar --ai reset
+# magnetar --ai train
+# magnetar --ai reset
 ```
 
 ## ⚙️ | Android Runtime
@@ -53,8 +66,8 @@ magnetar --ai reset
 Exanple Usages:
 
 ```
-magnetar --art optimize
-magnetar --art profile speed-profile
+# magnetar --art optimize
+# magnetar --art profile speed-profile
 ```
 
 ## 📀 | Backup
@@ -72,8 +85,8 @@ magnetar --art profile speed-profile
 Example Usages:
 
 ```
-magnetar --backup import
-magnetar --backup export
+# magnetar --backup import
+# magnetar --backup export
 ```
 
 ## 🐞 | Bugreport
@@ -83,7 +96,7 @@ magnetar --backup export
 Example Usage:
 
 ```
-magnetar --bugreport
+# magnetar --bugreport
 ```
 
 ## 🗃️ | Database
@@ -118,9 +131,9 @@ magnetar --bugreport
 Example Usages:
 
 ```
-magnetar --database custom
-magnetar --database static
-magnetar --database reset renderer
+# magnetar --database custom
+# magnetar --database static
+# magnetar --database reset renderer
 ```
 
 ## 💤 | Doze
@@ -150,7 +163,7 @@ magnetar --database reset renderer
 Example Usage:
 
 ```
-magnetar --doze aggressive
+# magnetar --doze aggressive
 ```
 
 ## ⚡ | Fast Charge
@@ -168,7 +181,7 @@ magnetar --doze aggressive
 Example Usage:
 
 ```
-magnetar --fastcharge disable
+# magnetar --fastcharge disable
 ```
 
 ## 🎮 | Game Utility
@@ -186,7 +199,7 @@ magnetar --fastcharge disable
 Example Usage:
 
 ```
-magnetar --game enable
+# magnetar --game enable
 ```
 
 ## 🎨 | KCAL
@@ -220,7 +233,7 @@ magnetar --game enable
 Example Usage:
 
 ```
-magnetar --kcal obsidian
+# magnetar --kcal obsidian
 ```
 
 ### ✏️ | Profiling
@@ -228,13 +241,13 @@ magnetar --kcal obsidian
 Adding:
 
 ```
-magnetar --kcal set <profile> <com.package.name>
+# magnetar --kcal set <profile> <com.package.name>
 ```
 
 Removing:
 
 ```
-magnetar --kcal unset <com.package.name>
+# magnetar --kcal unset <com.package.name>
 ```
 
 ## 🗝️ | Key
@@ -252,9 +265,9 @@ magnetar --kcal unset <com.package.name>
 Example Usages:
 
 ```
-magnetar --key generate
-magnetar --key generate abc123
-magnetar --key verify
+# magnetar --key generate
+# magnetar --key generate abc123
+# magnetar --key verify
 ```
 
 ## 📋 | Log
@@ -276,8 +289,8 @@ magnetar --key verify
 Example Usages:
 
 ```
-magnetar --log debug
-magnetar --log export
+# magnetar --log debug
+# magnetar --log export
 ```
 
 ## 📳 | Modes
@@ -323,7 +336,7 @@ magnetar --log export
 Example Usage:
 
 ```
-magnetar --mode balance+
+# magnetar --mode balance+
 ```
 
 ### ✏️ | Profiling
@@ -331,13 +344,13 @@ magnetar --mode balance+
 Adding:
 
 ```
-magnetar --mode set <profile> <com.package.name>
+# magnetar --mode set <profile> <com.package.name>
 ```
 
 Removing:
 
 ```
-magnetar --mode unset <com.package.name>
+# magnetar --mode unset <com.package.name>
 ```
 
 ## 📌 | Notification
@@ -355,7 +368,7 @@ magnetar --mode unset <com.package.name>
 Example Usage:
 
 ```
-magnetar --notification disable
+# magnetar --notification disable
 ```
 
 ## 🔋 | Powersave
@@ -368,7 +381,7 @@ magnetar --notification disable
 Example Usage:
 
 ```
-magnetar --powersave 25
+# magnetar --powersave 25
 ```
 
 ## ⌛ | Preload
@@ -390,7 +403,7 @@ magnetar --powersave 25
 Example Usage:
 
 ```
-magnetar --preload unload <com.package.name>
+# magnetar --preload unload <com.package.name>
 ```
 
 ## 🗄️ | RAM
@@ -420,7 +433,7 @@ magnetar --preload unload <com.package.name>
 Example Usage:
 
 ```
-magnetar --ram dynamic
+# magnetar --ram dynamic
 ```
 
 ### ✏️ | Profiling
@@ -428,18 +441,18 @@ magnetar --ram dynamic
 Adding:
 
 ```
-magnetar --ram set <profile> <com.package.name>
+# magnetar --ram set <profile> <com.package.name>
 ```
 
 Removing:
 
 ```
-magnetar --ram unset <com.package.name>
+# magnetar --ram unset <com.package.name>
 ```
 
 ## 📱 | Refresh-rate
 
-> MAGNETAR allows you to customize the refresh rate for each application. This is not applicable to devices that do not support multiple screen refresh rates. This option can also be synchronized, enabled, and disabled.
+> MAGNETAR allows you to customize the refresh rate for each application. This is not applicable to devices that do not support multiple screen refresh-rates. This option can also be synchronized, enabled, and disabled.
 
 - `enable`
 
@@ -460,7 +473,7 @@ magnetar --ram unset <com.package.name>
 Example Usage:
 
 ```
-magnetar --refresh-rate sync
+# magnetar --refresh-rate sync
 ```
 
 ### ✏️ | Profiling
@@ -468,13 +481,13 @@ magnetar --refresh-rate sync
 Adding:
 
 ```
-magnetar --refresh-rate set <profile> <com.package.name>
+# magnetar --refresh-rate set <profile> <com.package.name>
 ```
 
 Removing:
 
 ```
-magnetar --refresh-rate unset <com.package.name>
+# magnetar --refresh-rate unset <com.package.name>
 ```
 
 ## 🖼️ | Renderer
@@ -500,7 +513,7 @@ magnetar --refresh-rate unset <com.package.name>
 Example Usage:
 
 ```
-magnetar --renderer skiagl
+# magnetar --renderer skiagl
 ```
 
 ### ✏️ | Profiling
@@ -508,13 +521,13 @@ magnetar --renderer skiagl
 Adding:
 
 ```
-magnetar --renderer set <profile> <com.package.name>
+# magnetar --renderer set <profile> <com.package.name>
 ```
 
 Removing:
 
 ```
-magnetar --renderer unset <com.package.name>
+# magnetar --renderer unset <com.package.name>
 ```
 
 ## 🖼️ | Resolution
@@ -540,7 +553,7 @@ magnetar --renderer unset <com.package.name>
 Example Usage:
 
 ```
-magnetar --resolution 69
+# magnetar --resolution 69
 ```
 
 ## 🔥 | Thermal
@@ -558,7 +571,7 @@ magnetar --resolution 69
 Example Usage:
 
 ```
-magnetar --thermal enable
+# magnetar --thermal enable
 ```
 
 ### ✏️ | Profiling
@@ -566,26 +579,26 @@ magnetar --thermal enable
 Adding:
 
 ```
-magnetar --thermal set <profile> <com.package.name>
+# magnetar --thermal set <profile> <com.package.name>
 ```
 
 Removing:
 
 ```
-magnetar --thermal unset <com.package.name>
+# magnetar --thermal unset <com.package.name>
 ```
 
 ## 🌡️ | Threshold
 
-> With MAGNETAR, you may alter the threshold to postpone or advance cooldown mode activation. This only allows for a temperature range of 38-48 degrees Celsius, and while charging, the base threshold is subtracted by 3. This option can also be set per application; however it is only available for MAGNETAR+ users.
+> With MAGNETAR, you may alter the threshold to postpone or advance cooldown mode activation. This only allows for a temperature range of 40-50 degrees Celsius, and while charging, the base threshold is subtracted by 3. This option can also be set per application; however it is only available for MAGNETAR+ users.
 
-- `38-48`
-  > The threshold value at which MAGNETAR's cooldown mode feature is activated.
+- `40-50`
+  > The threshold value at which MAGNETAR's cooldown mode feature is activated. Setting threshold value to 49 or 50 would require MAGNETAR+.
 
 Example Usage:
 
 ```
-magnetar --threshold 45
+# magnetar --threshold 45
 ```
 
 ### ✏️ | Profiling
@@ -593,13 +606,13 @@ magnetar --threshold 45
 Adding:
 
 ```
-magnetar --threshold set <profile> <com.package.name>
+# magnetar --threshold set <profile> <com.package.name>
 ```
 
 Removing:
 
 ```
-magnetar --threshold unset <com.package.name>
+# magnetar --threshold unset <com.package.name>
 ```
 
 ## 🔄 | Update
@@ -625,7 +638,7 @@ magnetar --threshold unset <com.package.name>
 Example Usage:
 
 ```
-magnetar --update check
+# magnetar --update check
 ```
 
 ## 👤 | User
@@ -643,7 +656,7 @@ magnetar --update check
 Example Usage:
 
 ```
-magnetar --user view
+# magnetar --user view
 ```
 
 ## 🆘 | CLI
