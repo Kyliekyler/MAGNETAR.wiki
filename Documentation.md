@@ -117,7 +117,7 @@ Example Usage:
 
 - `reset`
 
-  > Delete all or specific databases, such as the ones listed below:
+  > Delete `all` or specific databases, such as the ones listed below:
 
   - `mode`
   - `kcal`
@@ -303,7 +303,7 @@ Example Usages:
 
 - `endurance+`
 
-  > This mode reduces CPU frequencies by 20% and GPU frequencies by 40%, favoring battery life over performance and giving you an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
+  > This mode reduces CPU frequencies by 20% and GPU frequencies by 50%, favoring battery life over performance and giving you an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
 
 - `endurance`
 
