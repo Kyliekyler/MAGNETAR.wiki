@@ -20,8 +20,8 @@ You can ask one of the admins in [MAGNETAR](https://telegram.dog/MAGNETARCHAT) f
 Payment methods such as [PayPal](https://paypal.me/alquiogue) and cryptocurrency are accepted.
 
 - Paypal Email: `armiquiogue@gmail.com`
-- Binance ID: `389919273`
-  > _Note: Send only <ins>USDT</ins> in this Binance Account_
+- Binance Pay ID: `390004650`
+  > _Note: Send only <ins>USDT</ins> to this Binance Pay ID_
 
 If these options are not available, please contact [Kyliekyler](https://telegram.dog/Kyliekyler) to discuss alternative payment methods.
 
