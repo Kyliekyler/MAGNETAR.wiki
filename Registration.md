@@ -2,6 +2,8 @@
   <img src="https://telegra.ph/file/a6f86d01a1f86e0e3d3c1.png">
 </p>
 
+[![MAGNEPEDIA](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FKyliekyler%2FMAGNETAR%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=wikipedia.svg&icon_color=%23E7E7E7&title=Wiki+Views&edge_flat=false)](https://github.com/Kyliekyler/MAGNETAR/wiki)
+
 ## Registration
 
 You must purchase MAGNETAR+ for $3.00 and generate your secure key by flashing a MAGNETAR PAPA version or higher and running the `magnetar --key generate` command.
