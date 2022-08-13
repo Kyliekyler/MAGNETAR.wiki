@@ -1,8 +1,5 @@
-# MAGNEPEDIA
-
 <p align="center">
-  <img src="https://github.com/Kyliekyler/MAGNETAR/blob/master/.github/logo.png">
-  Device Performance Optimizer — Aims To Provide An Optimal Experience At Every Usage Scenario
+  <img src="https://telegra.ph/file/a6f86d01a1f86e0e3d3c1.png">
 </p>
 
 ## What is MAGNETAR?
