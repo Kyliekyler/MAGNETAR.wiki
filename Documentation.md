@@ -203,7 +203,7 @@ Example Usage:
 
 <h2 id="kcal">🎨 | KCAL</h2>
 
-With MAGNETAR, you can select different color profiles for your device's screen or even set them per application. To function, this feature requires MAGNETAR+.
+With MAGNETAR, you can choose different color profiles for your device's screen or even set per-app color profiles; however, setting per-app color profiles requires MAGNETAR+.
 
 - `default`
 
@@ -249,7 +249,7 @@ Removing:
 # magnetar --kcal unset <com.package.name>
 ```
 
-<h2 id="key">🗝️ | Key</h2>
+<h2 id="key">🔑 | Key</h2>
 
 MAGNETAR allows you to generate a secure key that will be used when you register for MAGNETAR+.
 
