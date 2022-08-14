@@ -27,46 +27,42 @@ magnetar
 
 ## Which version is best?
 
-> Latest. MAGNETAR follows NATO Phonetic Alphabet for version naming. A for Alpha, B for Bravo and so on, so it was like versioning 1, 2, 3... but using A, B, C... from which it has bug fixes and newer features from previous builds.
+> Latest. For version naming, MAGNETAR uses the NATO Phonetic Alphabet. A stood for Alpha, B for Bravo, and so on, so it was similar to versioning 1, 2, 3... but with A, B, and C... It includes bug fixes and newer features from previous builds.
 
 ## Does MAGNETAR conflicts with other tweaking modules?
 
-> Yes and no. MAGNETAR will try to attempt overriding tweaking modules/app to avoid conflict between files but for those tweaker that also got alive engine may conflict setting parameters on a file. So in conclusion, do avoid installing multiple mods in your phone because it can do more harm than good.
+> Yes and no. MAGNETAR will attempt to override tweaking modules/apps to avoid file conflict, but for those tweakers that also got alive engine may conflict setting parameters on a file. In conclusion, avoid installing multiple mods on your phone because it can cause more harm than good.
 
 ## Can I use thermal modules with MAGNETAR?
 
-> Yes you can as long as you don't disable thermals using MAGNETAR.
-
-## Does MAGNETAR includes touch tweaks?
-
-> No, it doesn't include anything related to touch responsiveness.
+> Yes, as long as you don't use MAGNETAR to disable thermals.
 
 ## Is MAGNETAR available for all devices?
 
-> Yes it can be flashed on any arm and aarch64 android devices rooted with Magisk.
+> Yes, it can be flashed on any armeabi-v7a or arm64-v8a rooted Android device using Magisk.
 
 ## Can I disable cooldown mode?
 
-> No, this feature can't be turned off but you can adjust threshold to a higher value (max is 48°C).
+> No, you cannot disable this feature, but you can increase the threshold (the maximum is 50°C).
 
-See More: `magnetar --help threshold`
+See More: [Threshold Wiki](https://github.com/Kyliekyler/MAGNETAR/wiki/Documentation#%EF%B8%8F--threshold)
 
 ## My phone is always on endurance+ mode, how can I fix it?
 
-> Make sure OS Battery Saving Feature is turned off and you can adjust the automatic powersaver by running `magnetar --powersave <option>` in which option can be 0-50 battery percentage.
+> Make sure the OS Battery Saving Feature is turned off, and you can adjust the automatic powersaver by running `magnetar --powersave <option>`, where option can range from 0 to 50 percent battery percentage.
 
-See More: `magnetar --help powersave`
+See More: [Powersave Wiki](https://github.com/Kyliekyler/MAGNETAR/wiki/Documentation#--powersave)
 
 ## Phone is lagging when I play games for some time, what to do?
 
-> When phone heats up, MAGNETAR may activate Cooldown Mode as a safety response to avoid overheating this may cause the phone to throttle down and as a result you can experience lag. Tips to avoid MAGNETAR activating Cooldown Mode. Dont play while phone is charging because when charging MAGNETAR will be more temperature aware and also maintain your phone temperature cooler than the threshold has been set.
+> When the phone heats up, MAGNETAR may activate Cooldown Mode as a precautionary measure to prevent overheating. This may cause the phone to throttle down and cause lag. To avoid MAGNETAR activating Cooldown Mode, do not play while your phone is charging, as MAGNETAR will be more temperature aware and will try keep your phone temperature lower than the threshold you have set.
 
-See More: `magnetar --help threshold`
+See More: [Threshold Wiki](https://github.com/Kyliekyler/MAGNETAR/wiki/Documentation#%EF%B8%8F--threshold)
 
 ## MAGNETAR App doesn't work, what can I do?
 
-> Uninstall. Newer MAGNETAR versions doesn't run with the unofficial app any more and has been deprecated since KILO version.
+> Uninstall. The unofficial app no longer works with newer MAGNETAR versions and has been deprecated since the KILO version.
 
 ## How do I uninstall MAGNETAR?
 
-> Uninstalling can be done through Magisk app, remove like any other modules.
+> Uninstalling is possible via the Magisk app; simply remove as you would any other module.
