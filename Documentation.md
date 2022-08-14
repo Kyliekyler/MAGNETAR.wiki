@@ -529,7 +529,7 @@ Removing:
 # magnetar --renderer unset <com.package.name>
 ```
 
-<h2 id="resolution">🖼️ | Resolution</h2>
+<h2 id="resolution">📲 | Resolution</h2>
 
 MAGNETAR allows you to rescale your device's resolution to be lower, freeing up GPU resources for improved game performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it.
 
