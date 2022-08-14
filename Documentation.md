@@ -2,7 +2,7 @@
   <img src="https://telegra.ph/file/a6f86d01a1f86e0e3d3c1.png">
 </p>
 
-[![MAGNEPEDIA](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FKyliekyler%2FMAGNETAR%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=wikipedia.svg&icon_color=%23E7E7E7&title=Wiki+Views&edge_flat=false)](https://github.com/Kyliekyler/MAGNETAR/wiki)
+[![MAGNEPEDIA](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FKyliekyler%2FMAGNETAR%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=wikipedia.svg&icon_color=%23E7E7E7&title=Wiki+View&edge_flat=false)](https://github.com/Kyliekyler/MAGNETAR/wiki)
 
 ## Documentation & Manual
 
@@ -10,7 +10,7 @@ The purpose of this page is to give you all information about MAGNETAR.
 
 ## 🔘 | Initialization
 
-> MAGNETAR requires root privileges to operate. Before entering any MAGNETAR CLI commands, the user must first grant root permission to the terminal emulator using the `su` command. Example commands that are executed under `#` prefix are executed with root permission.
+MAGNETAR requires root privileges to operate. Before entering any MAGNETAR CLI commands, the user must first grant root permission to the terminal emulator using the `su` command. Example commands that are executed under `#` prefix are executed with root permission.
 
 Example Usages:
 
@@ -23,7 +23,7 @@ $ su -c magnetar --manual
 
 ## 🧠 | AI
 
-> MAGNETAR employs a machine learning algorithm to improve overall user experience by adapting how things are set and/or controlled based on how users interact with the device.
+MAGNETAR employs a machine learning algorithm to improve overall user experience by adapting how things are set and/or controlled based on how users interact with the device.
 
 - `train`
 
@@ -42,7 +42,7 @@ Example Usages:
 
 ## ⚙️ | Android Runtime
 
-> ART performs better than JIT (just-in-time) compilation into bytecode because it uses AOT (ahead-of-time) compilation into native code. ART can be configured to perform this optimization in a variety of ways.
+ART performs better than JIT (just-in-time) compilation into bytecode because it uses AOT (ahead-of-time) compilation into native code. ART can be configured to perform this optimization in a variety of ways.
 
 - `optimize`
 
@@ -71,7 +71,7 @@ Exanple Usages:
 
 ## 📀 | Backup
 
-> MAGNETAR allows the user to save a backup of all configuration settings.
+MAGNETAR allows the user to save a backup of all configuration settings.
 
 - `export`
 
@@ -90,7 +90,7 @@ Example Usages:
 
 ## 🐞 | Bugreport
 
-> MAGNETAR allows you to send a bugreport directly from its CLI; however, you must have an active internet connection to send the file to the [bugreport channel](https://telegram.dog/MAGNETARBUGREPORT).
+MAGNETAR allows you to send a bugreport directly from its CLI; however, you must have an active internet connection to send the file to the [bugreport channel](https://telegram.dog/MAGNETARBUGREPORT).
 
 Example Usage:
 
@@ -100,7 +100,7 @@ Example Usage:
 
 ## 🗃️ | Database
 
-> MAGNETAR allows you to manage and view saved data for per-app profiles such as renderer, refresh rate, kcal, and others...
+MAGNETAR allows you to manage and view saved data for per-app profiles such as renderer, refresh rate, kcal, and others...
 
 - `custom`
 
@@ -137,7 +137,7 @@ Example Usages:
 
 ## 💤 | Doze
 
-> In doze mode, the system tries to save battery life by limiting app access to network and CPU-intensive services. It also prevents apps from connecting to the network and postpones their jobs, syncs, and standard alarms. With MAGNETAR, you can choose a preset profile to help you restrict apps with varying intensities, as shown below:
+In doze mode, the system tries to save battery life by limiting app access to network and CPU-intensive services. It also prevents apps from connecting to the network and postpones their jobs, syncs, and standard alarms. With MAGNETAR, you can choose a preset profile to help you restrict apps with varying intensities, as shown below:
 
 - `default`
 
@@ -167,7 +167,7 @@ Example Usage:
 
 ## ⚡ | Fast Charge
 
-> Allows compatible kernels to enable or disable the force fast charging feature; enabling this feature may cause the device to overheat due to the faster charging speed.
+Allows compatible kernels to enable or disable the force fast charging feature; enabling this feature may cause the device to overheat due to the faster charging speed.
 
 - `enable`
 
@@ -185,7 +185,7 @@ Example Usage:
 
 ## 🎮 | Game Utility
 
-> MAGNETAR enables a game dashboard-like experience for a more immersive gaming experience.
+MAGNETAR enables a game dashboard-like experience for a more immersive gaming experience.
 
 - `enable`
 
@@ -203,7 +203,7 @@ Example Usage:
 
 ## 🎨 | KCAL
 
-> With MAGNETAR, you can select different color profiles for your device's screen or even set them per application. To function, this feature requires MAGNETAR+.
+With MAGNETAR, you can select different color profiles for your device's screen or even set them per application. To function, this feature requires MAGNETAR+.
 
 - `default`
 
@@ -235,7 +235,7 @@ Example Usage:
 # magnetar --kcal obsidian
 ```
 
-### ✏️ | Profiling
+#### ✏️ | Profiling
 
 Adding:
 
@@ -251,7 +251,7 @@ Removing:
 
 ## 🗝️ | Key
 
-> MAGNETAR allows you to generate a secure key that will be used when you register for MAGNETAR+.
+MAGNETAR allows you to generate a secure key that will be used when you register for MAGNETAR+.
 
 - `generate`
 
@@ -271,7 +271,7 @@ Example Usages:
 
 ## 📋 | Log
 
-> MAGNETAR lets you view and/or export logs as needed.
+MAGNETAR lets you view and/or export logs as needed.
 
 - `activity`
 
@@ -294,7 +294,7 @@ Example Usages:
 
 ## 📳 | Modes
 
-> MAGNETAR enables you to run and/or configure modes per application. Cooldown and sleep modes, for example, cannot be overridden.
+MAGNETAR enables you to run and/or configure modes per application. Cooldown and sleep modes, for example, cannot be overridden.
 
 - `adaptive` (Recommended)
 
@@ -338,7 +338,7 @@ Example Usage:
 # magnetar --mode balance+
 ```
 
-### ✏️ | Profiling
+#### ✏️ | Profiling
 
 Adding:
 
@@ -354,7 +354,7 @@ Removing:
 
 ## 📌 | Notification
 
-> You can disable or enable MAGNETAR's notification service.
+You can disable or enable MAGNETAR's notification service.
 
 - `enable`
 
@@ -372,7 +372,7 @@ Example Usage:
 
 ## 🔋 | Powersave
 
-> With MAGNETAR, you can set an automatic power saver between 0 and 50 percent battery capacity.
+With MAGNETAR, you can set an automatic power saver between 0 and 50 percent battery capacity.
 
 - `0-50`
   > A value between 1 and 50 tells MAGNETAR when to enable endurance+ mode and overrides other modes. If set to 0, this functionality is disabled.
@@ -385,7 +385,7 @@ Example Usage:
 
 ## ⌛ | Preload
 
-> You can preload applications in physical RAM with MAGNETAR, which accelerates read speeds. MAGNETAR+ is necessary for this feature to function.
+You can preload applications in physical RAM with MAGNETAR, which accelerates read speeds. MAGNETAR+ is necessary for this feature to function.
 
 - `load`
 
@@ -407,7 +407,7 @@ Example Usage:
 
 ## 🗄️ | RAM
 
-> MAGNETAR gives you the option of managing your RAM in a variety of ways. This can also be set per application, but only if you are registered with MAGNETAR+.
+MAGNETAR gives you the option of managing your RAM in a variety of ways. This can also be set per application, but only if you are registered with MAGNETAR+.
 
 - `dynamic`
 
@@ -435,7 +435,7 @@ Example Usage:
 # magnetar --ram dynamic
 ```
 
-### ✏️ | Profiling
+#### ✏️ | Profiling
 
 Adding:
 
@@ -451,7 +451,7 @@ Removing:
 
 ## 📱 | Refresh-rate
 
-> MAGNETAR allows you to customize the refresh rate for each application. This is not applicable to devices that do not support multiple screen refresh-rates. This option can also be synchronized, enabled, and disabled.
+MAGNETAR allows you to customize the refresh rate for each application. This is not applicable to devices that do not support multiple screen refresh-rates. This option can also be synchronized, enabled, and disabled.
 
 - `enable`
 
@@ -475,7 +475,7 @@ Example Usage:
 # magnetar --refresh-rate sync
 ```
 
-### ✏️ | Profiling
+#### ✏️ | Profiling
 
 Adding:
 
@@ -491,7 +491,7 @@ Removing:
 
 ## 🖼️ | Renderer
 
-> MAGNETAR allows you to configure the renderer, even per application. It can also be turned off.
+MAGNETAR allows you to configure the renderer, even per application. It can also be turned off.
 
 - `opengl`
 
@@ -515,7 +515,7 @@ Example Usage:
 # magnetar --renderer skiagl
 ```
 
-### ✏️ | Profiling
+#### ✏️ | Profiling
 
 Adding:
 
@@ -531,7 +531,7 @@ Removing:
 
 ## 🖼️ | Resolution
 
-> MAGNETAR allows you to rescale your device's resolution to be lower, freeing up GPU resources for improved game performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it.
+MAGNETAR allows you to rescale your device's resolution to be lower, freeing up GPU resources for improved game performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it.
 
 - `50-100`
 
@@ -557,7 +557,7 @@ Example Usage:
 
 ## 🔥 | Thermal
 
-> You can disable or enable system thermals with MAGNETAR. Disabling may improve performance, but the phone may heat up faster and degrade battery life faster over time. Additionally, disabling thermals will not disable MAGNETAR cooldown mode for safety reasons. This option can also be set per application; however it is only available for MAGNETAR+ users.
+You can disable or enable system thermals with MAGNETAR. Disabling may improve performance, but the phone may heat up faster and degrade battery life faster over time. Additionally, disabling thermals will not disable MAGNETAR cooldown mode for safety reasons. This option can also be set per application; however it is only available for MAGNETAR+ users.
 
 - `enable`
 
@@ -573,7 +573,7 @@ Example Usage:
 # magnetar --thermal enable
 ```
 
-### ✏️ | Profiling
+#### ✏️ | Profiling
 
 Adding:
 
@@ -589,7 +589,7 @@ Removing:
 
 ## 🌡️ | Threshold
 
-> With MAGNETAR, you may alter the threshold to postpone or advance cooldown mode activation. This only allows for a temperature range of 40-50 degrees Celsius, and while charging, the base threshold is subtracted by 3. This option can also be set per application; however it is only available for MAGNETAR+ users.
+With MAGNETAR, you may alter the threshold to postpone or advance cooldown mode activation. This only allows for a temperature range of 40-50 degrees Celsius, and while charging, the base threshold is subtracted by 3. This option can also be set per application; however it is only available for MAGNETAR+ users.
 
 - `40-50`
   > The threshold value at which MAGNETAR's cooldown mode feature is activated. Setting threshold value to 49 or 50 would require MAGNETAR+.
@@ -600,7 +600,7 @@ Example Usage:
 # magnetar --threshold 45
 ```
 
-### ✏️ | Profiling
+#### ✏️ | Profiling
 
 Adding:
 
@@ -616,7 +616,7 @@ Removing:
 
 ## 🔄 | Update
 
-> MAGNETAR allows you to install/check updates and switch between stable, beta, and canary update channels. However, only MAGNETAR+ users can install the update from the CLI and switch to the canary channel.
+MAGNETAR allows you to install/check updates and switch between stable, beta, and canary update channels. However, only MAGNETAR+ users can install the update from the CLI and switch to the canary channel.
 
 - `check`
 
@@ -642,7 +642,7 @@ Example Usage:
 
 ## 👤 | User
 
-> You can check and manage user configurations with MAGNETAR.
+You can check and manage user configurations with MAGNETAR.
 
 - `view`
 
@@ -660,6 +660,6 @@ Example Usage:
 
 ## 🆘 | CLI
 
-> Can't seem to find what you're looking for or getting an error message? Some of the commands in the wiki may not be available for all MAGNETAR versions, but it is equipped with a manual to guide users based on the version they have.
+Can't seem to find what you're looking for or getting an error message? Some of the commands in the wiki may not be available for all MAGNETAR versions, but it is equipped with a manual to guide users based on the version they have.
 
 Check Out: `magnetar --manual`
