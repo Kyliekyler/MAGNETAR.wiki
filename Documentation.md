@@ -2,13 +2,13 @@
   <img src="https://telegra.ph/file/a6f86d01a1f86e0e3d3c1.png">
 </p>
 
-[![MAGNEPEDIA](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FKyliekyler%2FMAGNETAR%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=wikipedia.svg&icon_color=%23E7E7E7&title=Wiki+View&edge_flat=false)](https://github.com/Kyliekyler/MAGNETAR/wiki)
+[![MAGNEPEDIA](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FKyliekyler%2FMAGNETAR%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=wikipedia.svg&icon_color=%23E7E7E7&title=Wiki+Views&edge_flat=false)](https://github.com/Kyliekyler/MAGNETAR/wiki)
 
 <h2>Documentation & Manual</h2>
 
 The purpose of this page is to give you all information about MAGNETAR.
 
-<h2 id="Initialization">🔘 | Initialization</h2>
+<h2 id="initialization">🔘 | Initialization</h2>
 
 MAGNETAR requires root privileges to operate. Before entering any MAGNETAR CLI commands, the user must first grant root permission to the terminal emulator using the `su` command. Example commands that are executed under `#` prefix are executed with root permission.
 
@@ -405,7 +405,7 @@ Example Usage:
 # magnetar --preload unload <com.package.name>
 ```
 
-<h2 id="ram">🗄️ | RAM</h2>
+<h2 id="lmk">🗄️ | RAM</h2>
 
 MAGNETAR gives you the option of managing your RAM in a variety of ways. This can also be set per application, but only if you are registered with MAGNETAR+.
 
@@ -435,7 +435,7 @@ Example Usage:
 # magnetar --ram dynamic
 ```
 
-<h4 id="ram-profiling">✏️ | Profiling</h4>
+<h4 id="lmk-profiling">✏️ | Profiling</h4>
 
 Adding:
 
