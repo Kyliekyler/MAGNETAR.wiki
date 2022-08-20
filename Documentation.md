@@ -90,7 +90,7 @@ Example Usages:
 
 <h2 id="bugreport">🐞 | Bugreport</h2>
 
-MAGNETAR allows you to send a bugreport directly from its CLI; however, you must have an active internet connection to send the file to the [bugreport channel](https://telegram.dog/MAGNETARBUGREPORT).
+MAGNETAR allows user to send a bugreport directly from its CLI; however, user must have an active internet connection to send the file to the [bugreport channel](https://telegram.dog/MAGNETARBUGREPORT).
 
 Example Usage:
 
@@ -100,19 +100,19 @@ Example Usage:
 
 <h2 id="database">🗃️ | Database</h2>
 
-MAGNETAR allows you to manage and view saved data for per-app profiles such as renderer, refresh rate, kcal, and others...
+MAGNETAR allows user to manage and view saved data for per-app profiles such as renderer, refresh rate, kcal, and others...
 
 - `custom`
 
-  > View the custom profiles you've created.
+  > View the custom profiles created.
 
 - `static`
 
-  > Find out which games MAGNETAR might be able to detect automatically on your device.
+  > Find out which games MAGNETAR might be able to detect automatically on the device.
 
 - `refresh`
 
-  > Updates the static database app list; use this command if you want MAGNETAR to detect a newly installed app.
+  > Updates the static database app list; use this command if want MAGNETAR to detect a newly installed app.
 
 - `reset`
 
@@ -137,7 +137,7 @@ Example Usages:
 
 <h2 id="doze">💤 | Doze</h2>
 
-In doze mode, the system tries to save battery life by limiting app access to network and CPU-intensive services. It also prevents apps from connecting to the network and postpones their jobs, syncs, and standard alarms. With MAGNETAR, you can choose a preset profile to help you restrict apps with varying intensities, as shown below:
+In doze mode, the system tries to save battery life by limiting app access to network and CPU-intensive services. It also prevents apps from connecting to the network and postpones their jobs, syncs, and standard alarms. With MAGNETAR, user can choose a preset profile to help you restrict apps with varying intensities, as shown below:
 
 - `default`
 
@@ -203,7 +203,7 @@ Example Usage:
 
 <h2 id="kcal">🎨 | KCAL</h2>
 
-With MAGNETAR, you can choose different color profiles for your device's screen or even set per-app color profiles; however, setting per-app color profiles requires MAGNETAR+.
+With MAGNETAR, user can choose different color profiles for the device's screen or even set per-app color profiles; however, setting per-app color profiles requires MAGNETAR+.
 
 - `default`
 
@@ -251,7 +251,7 @@ Removing:
 
 <h2 id="key">🔑 | Key</h2>
 
-MAGNETAR allows you to generate a secure key that will be used when you register for MAGNETAR+.
+MAGNETAR allows user to generate a secure key that will be used to register for MAGNETAR+.
 
 - `generate`
 
@@ -271,7 +271,7 @@ Example Usages:
 
 <h2 id="log">📋 | Log</h2>
 
-MAGNETAR lets you view and/or export logs as needed.
+MAGNETAR lets user view and/or export logs as needed.
 
 - `activity`
 
@@ -294,7 +294,7 @@ Example Usages:
 
 <h2 id="modes">📳 | Modes</h2>
 
-MAGNETAR enables you to run and/or configure modes per application. Cooldown and sleep modes, for example, cannot be overridden.
+MAGNETAR enables user to run and/or configure modes per application. Cooldown and sleep modes, for example, cannot be overridden.
 
 - `adaptive` (Recommended)
 
@@ -302,15 +302,15 @@ MAGNETAR enables you to run and/or configure modes per application. Cooldown and
 
 - `endurance+`
 
-  > This mode reduces CPU frequencies by 20% and GPU frequencies by 50%, favoring battery life over performance and giving you an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
+  > This mode reduces CPU frequencies by 20% and GPU frequencies by 50%, favoring battery life over performance and giving user an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
 
 - `endurance`
 
-  > This mode reduces CPU and GPU frequencies by about 15% and 40%, respectively, allowing you to gain an extra screen on time at the expense of performance.
+  > This mode reduces CPU and GPU frequencies by about 15% and 40%, respectively, allowing user to gain an extra screen on time at the expense of performance.
 
 - `balance`
 
-  > This mode reduces CPU frequencies by about 10% and GPU frequencies by 20%, giving you just enough performance while saving battery life.
+  > This mode reduces CPU frequencies by about 10% and GPU frequencies by 20%, giving user just enough performance while saving battery life.
 
 - `balance+`
 
@@ -372,7 +372,7 @@ Example Usage:
 
 <h2 id="powersave">🔋 | Powersave</h2>
 
-With MAGNETAR, you can set an automatic power saver between 0 and 50 percent battery capacity.
+With MAGNETAR, user can set an automatic power saver between 0 and 50 percent battery capacity.
 
 - `0-50`
   > A value between 1 and 50 tells MAGNETAR when to enable endurance+ mode and overrides other modes. If set to 0, this functionality is disabled.
@@ -385,15 +385,11 @@ Example Usage:
 
 <h2 id="preload">⌛ | Preload</h2>
 
-You can preload applications in physical RAM with MAGNETAR, which accelerates read speeds. MAGNETAR+ is necessary for this feature to function.
+User can preload applications in physical RAM with MAGNETAR, which accelerates read speeds. MAGNETAR+ is necessary for this feature to function.
 
 - `load`
 
   > Loads the application into the RAM.
-
-- `reload`
-
-  > Reloads every previously loaded application into RAM.
 
 - `unload`
 
@@ -407,7 +403,7 @@ Example Usage:
 
 <h2 id="lmk">🗄️ | RAM</h2>
 
-MAGNETAR gives you the option of managing your RAM in a variety of ways. This can also be set per application, but only if you are registered with MAGNETAR+.
+MAGNETAR gives user the option of managing the RAM in a variety of ways. This can also be set per application, but only if you are registered with MAGNETAR+.
 
 - `dynamic`
 
@@ -451,7 +447,7 @@ Removing:
 
 <h2 id="refresh-rate">📱 | Refresh-rate</h2>
 
-MAGNETAR allows you to customize the refresh rate for each application. This is not applicable to devices that do not support multiple screen refresh-rates. This option can also be synchronized, enabled, and disabled.
+MAGNETAR allows user to customize the refresh rate for each application. This is not applicable to devices that do not support multiple screen refresh-rates. This option can also be synchronized, enabled, and disabled.
 
 - `enable`
 
@@ -491,7 +487,7 @@ Removing:
 
 <h2 id="renderer">🖼️ | Renderer</h2>
 
-MAGNETAR allows you to configure the renderer, even per application. It can also be turned off.
+MAGNETAR allows user to configure the renderer, even per application. It can also be turned off.
 
 - `opengl`
 
@@ -531,7 +527,7 @@ Removing:
 
 <h2 id="resolution">📲 | Resolution</h2>
 
-MAGNETAR allows you to rescale your device's resolution to be lower, freeing up GPU resources for improved game performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it.
+MAGNETAR allows user to rescale the device's resolution to be lower, freeing up GPU resources for improved rendering performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it.
 
 - `50-100`
 
@@ -557,7 +553,7 @@ Example Usage:
 
 <h2 id="thermal">🔥 | Thermal</h2>
 
-You can disable or enable system thermals with MAGNETAR. Disabling may improve performance, but the phone may heat up faster and degrade battery life faster over time. Additionally, disabling thermals will not disable MAGNETAR cooldown mode for safety reasons. This option can also be set per application; however it is only available for MAGNETAR+ users.
+User can disable or enable system thermals with MAGNETAR. Disabling may improve performance, but the phone may heat up faster and degrade battery life faster over time. Additionally, disabling thermals will not disable MAGNETAR cooldown mode for safety reasons. This option can also be set per application; however it is only available for MAGNETAR+ users.
 
 - `enable`
 
@@ -616,7 +612,7 @@ Removing:
 
 <h2 id="update">🔄 | Update</h2>
 
-MAGNETAR allows you to install/check updates and switch between stable, beta, and canary update channels. However, only MAGNETAR+ users can install the update from the CLI and switch to the canary channel.
+MAGNETAR allows user to install/check updates and switch between stable, beta, and canary update channels. However, only MAGNETAR+ users can install the update from the CLI and/or switch to the canary channel.
 
 - `check`
 
@@ -642,7 +638,7 @@ Example Usage:
 
 <h2 id="user">👤 | User</h2>
 
-You can check and manage user configurations with MAGNETAR.
+User can check and manage user configurations with MAGNETAR.
 
 - `view`
 

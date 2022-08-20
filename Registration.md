@@ -20,7 +20,6 @@ Payment methods such as [PayPal](https://paypal.me/alquiogue) and cryptocurrency
 
 - Paypal Email: `armiquiogue@gmail.com`
 - Binance Pay ID: `390004650`
-  > _Note: Send only <ins>USDT</ins> to this Binance Pay ID_
 
 If these options are not available, please contact [Kyliekyler](https://telegram.dog/Kyliekyler) to discuss alternative payment methods.
 
