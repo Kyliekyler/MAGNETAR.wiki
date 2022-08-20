@@ -23,7 +23,7 @@ $ su -c magnetar --manual
 
 <h2 id="machine-learning">🧠 | AI</h2>
 
-MAGNETAR employs a machine learning algorithm to improve overall user experience by adapting how things are set and/or controlled based on how users interact with the device.
+MAGNETAR employs a machine learning algorithm to improve overall user experience by adapting how things are set and/or controlled based on how user interact with the device.
 
 - `train`
 
@@ -31,7 +31,7 @@ MAGNETAR employs a machine learning algorithm to improve overall user experience
 
 - `reset`
 
-  > Reset machine learning data; this command will erase learn rates and may result in incorrect adaptation based on user usage after resetting. Keep in mind that the longer you use MAGNETAR, the better you will become at adapting; resetting will return you to the beginning.
+  > Reset machine learning data; this command will erase learn rates and may result in incorrect adaptation based on user usage after resetting. Keep in mind that the longer a user uses MAGNETAR, the better it will become at adapting.
 
 Example Usages:
 
@@ -75,11 +75,11 @@ MAGNETAR allows the user to save a backup of all configuration settings.
 
 - `export`
 
-  > Back up your configuration in the MAGNETAR folder on your internal storage.
+  > Back up user configuration in the MAGNETAR folder on the internal storage.
 
 - `import`
 
-  > Select and restore your backup; all of your previous data will be restored.
+  > Select and restore backup; all of the previous data will be restored.
 
 Example Usages:
 
@@ -90,7 +90,7 @@ Example Usages:
 
 <h2 id="bugreport">🐞 | Bugreport</h2>
 
-MAGNETAR allows user to send a bugreport directly from its CLI; however, user must have an active internet connection to send the file to the [bugreport channel](https://telegram.dog/MAGNETARBUGREPORT).
+MAGNETAR allows users to send a bugreport directly from its CLI; however, user must have an active internet connection to send the file to the [bugreport channel](https://telegram.dog/MAGNETARBUGREPORT).
 
 Example Usage:
 
@@ -100,7 +100,7 @@ Example Usage:
 
 <h2 id="database">🗃️ | Database</h2>
 
-MAGNETAR allows user to manage and view saved data for per-app profiles such as renderer, refresh rate, kcal, and others...
+MAGNETAR allows users to manage and view saved data for per-app profiles such as renderer, refresh rate, kcal, and others...
 
 - `custom`
 
@@ -137,7 +137,7 @@ Example Usages:
 
 <h2 id="doze">💤 | Doze</h2>
 
-In doze mode, the system tries to save battery life by limiting app access to network and CPU-intensive services. It also prevents apps from connecting to the network and postpones their jobs, syncs, and standard alarms. With MAGNETAR, user can choose a preset profile to help you restrict apps with varying intensities, as shown below:
+In doze mode, the system tries to save battery life by limiting app access to network and CPU-intensive services. It also prevents apps from connecting to the network and postpones their jobs, syncs, and standard alarms. With MAGNETAR, users can select a preset profile to help them restrict apps with varying intensities, as shown below:
 
 - `default`
 
@@ -167,7 +167,7 @@ Example Usage:
 
 <h2 id="fast-charge">⚡ | Fast Charge</h2>
 
-Allows compatible kernels to enable or disable the force fast charging feature; enabling this feature may cause the device to overheat due to the faster charging speed.
+MAGNETAR allows compatible kernels to enable or disable the force fast charging feature; enabling this feature may cause the device to overheat due to the faster charging speed.
 
 - `enable`
 
@@ -203,7 +203,7 @@ Example Usage:
 
 <h2 id="kcal">🎨 | KCAL</h2>
 
-With MAGNETAR, user can choose different color profiles for the device's screen or even set per-app color profiles; however, setting per-app color profiles requires MAGNETAR+.
+MAGNETAR allows users to select different color profiles for the device's screen as well as set per-app color profiles; however, setting per-app color profiles requires MAGNETAR+.
 
 - `default`
 
@@ -251,7 +251,7 @@ Removing:
 
 <h2 id="key">🔑 | Key</h2>
 
-MAGNETAR allows user to generate a secure key that will be used to register for MAGNETAR+.
+MAGNETAR allows the user to generate a secure key that will be used to register for MAGNETAR+ and/or check the status of the registration.
 
 - `generate`
 
@@ -271,7 +271,7 @@ Example Usages:
 
 <h2 id="log">📋 | Log</h2>
 
-MAGNETAR lets user view and/or export logs as needed.
+MAGNETAR allows users to view and/or export logs as needed.
 
 - `activity`
 
@@ -279,7 +279,7 @@ MAGNETAR lets user view and/or export logs as needed.
 
 - `debug`
 
-  > Display the debug log, which is displayed whenever MAGNETAR encounters an error while setting something on your device.
+  > Display the debug log, which is displayed whenever MAGNETAR encounters an error while setting something on the user device.
 
 - `export`
 
@@ -322,15 +322,15 @@ MAGNETAR enables user to run and/or configure modes per application. Cooldown an
 
 - `game`
 
-  > In this mode, the CPU frequency limitation is disabled, input boost frequencies are set to maximum, and the GPU frequency is also set to maximum to maintain superb gaming performance at the expense of battery life. This option is not available through CLI, however it will be activated automatically in adaptive mode when playing games for basic users. Only MAGNETAR+ users have the ability to lock and/or configure per-app game mode.
+  > In this mode, the CPU frequency limitation is disabled, input boost frequencies are set to maximum, and the GPU frequency is also set to maximum to maintain excellent gaming performance at the expense of battery life. This option is not available via CLI, but it will be activated automatically in adaptive mode when playing games for basic users. Only MAGNETAR+ users have the ability to lock and/or configure per-app game mode.
 
 - `cooldown`
 
-  > This mode will gradually reduce performance; the longer it is active, the lower the performance you will receive to prevent the device from overheating. This action can be accelerated or delayed by lowering or raising the threshold value and/or when the device is being charged.
+  > This mode gradually reduces performance; the longer it is active, the lower the performance the user will receive to prevent the device from overheating. This action can be sped up or slowed down by lowering or raising the threshold value and/or charging the device.
 
 - `sleep`
 
-  > This mode will be active after the device has gone to sleep, which will perform other maintenance tasks before pausing MAGNETAR's processes, which will resume once the device is activated again.
+  > This mode will be activated after the device has been put to sleep, and it will perform other maintenance tasks before pausing MAGNETAR's processes, which will resume once the device is turned back on.
 
 Example Usage:
 
@@ -354,7 +354,7 @@ Removing:
 
 <h2 id="notification">📌 | Notification</h2>
 
-You can disable or enable MAGNETAR's notification service.
+The user has the option to disable or enable the MAGNETAR notification service.
 
 - `enable`
 
@@ -385,7 +385,7 @@ Example Usage:
 
 <h2 id="preload">⌛ | Preload</h2>
 
-User can preload applications in physical RAM with MAGNETAR, which accelerates read speeds. MAGNETAR+ is necessary for this feature to function.
+With MAGNETAR, the user can preload applications in physical RAM, which speeds up read speeds. This feature requires MAGNETAR+ to function.
 
 - `load`
 
@@ -403,7 +403,7 @@ Example Usage:
 
 <h2 id="lmk">🗄️ | RAM</h2>
 
-MAGNETAR gives user the option of managing the RAM in a variety of ways. This can also be set per application, but only if you are registered with MAGNETAR+.
+MAGNETAR gives the user the ability to manage RAM in a variety of ways. This can also be configured per application, but only if the user is registered with MAGNETAR+.
 
 - `dynamic`
 
@@ -447,7 +447,7 @@ Removing:
 
 <h2 id="refresh-rate">📱 | Refresh-rate</h2>
 
-MAGNETAR allows user to customize the refresh rate for each application. This is not applicable to devices that do not support multiple screen refresh-rates. This option can also be synchronized, enabled, and disabled.
+MAGNETAR allows the user to customize the refresh rate for each application. This does not apply to devices that do not support multiple screen refresh rates. This option can also be synchronized, enabled, and disabled.
 
 - `enable`
 
@@ -487,7 +487,7 @@ Removing:
 
 <h2 id="renderer">🖼️ | Renderer</h2>
 
-MAGNETAR allows user to configure the renderer, even per application. It can also be turned off.
+MAGNETAR allows the user to configure the renderer, even per application. It can also be turned off.
 
 - `opengl`
 
@@ -499,7 +499,7 @@ MAGNETAR allows user to configure the renderer, even per application. It can als
 
 - `vulkan`
 
-  > This renderer will perform better at 3D rendering, giving you an advantage in the 3D space that is commonly used in games, but 2D rendering will be inferior to SkiaGL and OpenGL.
+  > This renderer will perform better at 3D rendering, giving user an advantage in the 3D space that is commonly used in games, but 2D rendering will be inferior to SkiaGL and OpenGL.
 
 - `disable`
 
@@ -527,11 +527,11 @@ Removing:
 
 <h2 id="resolution">📲 | Resolution</h2>
 
-MAGNETAR allows user to rescale the device's resolution to be lower, freeing up GPU resources for improved rendering performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it.
+MAGNETAR allows the user to rescale the device's resolution to be lower, freeing up GPU resources for improved rendering performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it.
 
 - `50-100`
 
-  > Select a percentage for device resolution; 100% will set your device's native screen resolution.
+  > Select a percentage for device resolution; 100% will set the device's native screen resolution.
 
 - `disable`
 
@@ -539,7 +539,7 @@ MAGNETAR allows user to rescale the device's resolution to be lower, freeing up 
 
 - `sync`
 
-  > Synchronize your DPI to allow MAGNETAR to rescale the resolution as it appears on your screen.
+  > Synchronize the DPI to allow MAGNETAR to rescale the resolution as it appears on the screen.
 
 - `fix`
 
@@ -553,7 +553,7 @@ Example Usage:
 
 <h2 id="thermal">🔥 | Thermal</h2>
 
-User can disable or enable system thermals with MAGNETAR. Disabling may improve performance, but the phone may heat up faster and degrade battery life faster over time. Additionally, disabling thermals will not disable MAGNETAR cooldown mode for safety reasons. This option can also be set per application; however it is only available for MAGNETAR+ users.
+With MAGNETAR, the user can disable or enable system thermals. Disabling may improve performance, but it may cause the phone to heat up faster and degrade battery life more quickly over time. Furthermore, for safety reasons, disabling thermals does not disable MAGNETAR cooldown mode. This option is also available per application, but it is only available to MAGNETAR+ users.
 
 - `enable`
 
@@ -585,7 +585,7 @@ Removing:
 
 <h2 id="threshold">🌡️ | Threshold</h2>
 
-With MAGNETAR, you may alter the threshold to postpone or advance cooldown mode activation. This only allows for a temperature range of 40-50 degrees Celsius, and while charging, the base threshold is subtracted by 3. This option can also be set per application; however it is only available for MAGNETAR+ users.
+With MAGNETAR, the user can change the threshold to delay or advance cooldown mode activation. This only allows for a temperature range of 40-50 degrees Celsius, and the base threshold is subtracted by 3 when charging. This option is also available per application, but it is only available to MAGNETAR+ users.
 
 - `40-50`
   > The threshold value at which MAGNETAR's cooldown mode feature is activated. Setting threshold value to 49 or 50 would require MAGNETAR+.
@@ -612,7 +612,7 @@ Removing:
 
 <h2 id="update">🔄 | Update</h2>
 
-MAGNETAR allows user to install/check updates and switch between stable, beta, and canary update channels. However, only MAGNETAR+ users can install the update from the CLI and/or switch to the canary channel.
+MAGNETAR allows users to install/check updates and switch between stable, beta, and canary update channels. However, only MAGNETAR+ users can install the update from the CLI and/or switch to the canary channel.
 
 - `check`
 
@@ -638,7 +638,7 @@ Example Usage:
 
 <h2 id="user">👤 | User</h2>
 
-User can check and manage user configurations with MAGNETAR.
+MAGNETAR allows users to check and manage user configurations.
 
 - `view`
 
