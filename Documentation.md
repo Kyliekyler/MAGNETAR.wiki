@@ -112,7 +112,7 @@ MAGNETAR allows users to manage and view saved data for per-app profiles such as
 
 - `refresh`
 
-  > Updates the static database app list; use this command if want MAGNETAR to detect a newly installed app.
+  > Updates the static database app list; use this command to allow MAGNETAR to detect a newly installed app.
 
 - `reset`
 
@@ -527,9 +527,9 @@ Removing:
 
 <h2 id="resolution">📲 | Resolution</h2>
 
-MAGNETAR allows the user to rescale the device's resolution to be lower, freeing up GPU resources for improved rendering performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it.
+MAGNETAR allows the user to reduce the device's resolution, freeing up GPU resources for improved rendering performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it. This option can also be set per application for Android 12 or newer devices registered with MAGNETAR+.
 
-- `50-100`
+- `50-90`
 
   > Select a percentage for device resolution; 100% will set the device's native screen resolution.
 
@@ -549,6 +549,20 @@ Example Usage:
 
 ```
 # magnetar --resolution 69
+```
+
+<h4 id="resolution-profiling">✏️ | Profiling</h4>
+
+Adding:
+
+```
+# magnetar --resolution set <profile> <com.package.name>
+```
+
+Removing:
+
+```
+# magnetar --resolution unset <com.package.name>
 ```
 
 <h2 id="thermal">🔥 | Thermal</h2>
