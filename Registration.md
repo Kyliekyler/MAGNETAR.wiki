@@ -10,7 +10,7 @@ You must purchase MAGNETAR+ for $3.00 and generate your secure key by flashing a
 
 It should be noted that a single registration only registers one device. Changing the operating system and/or formatting data will not invalidate the key, but if it fails to verify, we may re-add the key and replace the old key.
 
-Once you've completed the payment transaction, send the receipt and key to [Kyliekyler](tg://user?id=626338500) so that you can be added to the MAGNETAR+ group.
+Once you've completed the payment transaction, send the receipt and key to [Kyliekyler](https://telegram.dog/+rXrX0QhCGmczODJl) so that you can be added to the MAGNETAR+ group.
 
 You can ask one of the admins in [MAGNETAR](https://telegram.dog/MAGNETARCHAT) for help.
 
@@ -21,11 +21,11 @@ Payment methods such as [PayPal](https://paypal.me/alquiogue) and cryptocurrency
 - Paypal Email: `armiquiogue@gmail.com`
 - Binance Pay ID: `390004650`
 
-If these options are not available, please contact [Kyliekyler](https://telegram.dog/Kyliekyler) to discuss alternative payment methods.
+If these options are not available, please contact [Kyliekyler](https://telegram.dog/+rXrX0QhCGmczODJl) to discuss alternative payment methods.
 
 ### Key Verification
 
-The key verification process is performed just once per device registration. MAGNETAR PAPA and/or newer are required to generate the key by typing `magnetar --key generate` into the terminal; once completed, the key must be sent to [Kyliekyler](tg://user?id=626338500) and wait for it to be added to the registered user list before being verified with `magnetar --key verify`.
+The key verification process is performed just once per device registration. MAGNETAR PAPA and/or newer are required to generate the key by typing `magnetar --key generate` into the terminal; once completed, the key must be sent to [Kyliekyler](https://telegram.dog/+rXrX0QhCGmczODJl) and wait for it to be added to the registered user list before being verified with `magnetar --key verify`.
 
 ## Termination
 
