@@ -44,6 +44,10 @@ Example Usages:
 
 ART performs better than JIT (just-in-time) compilation into bytecode because it uses AOT (ahead-of-time) compilation into native code. ART can be configured to perform this optimization in a variety of ways.
 
+- `disable`
+
+  > Disables MAGNETAR+'s automatic ART optimization; changing the profile will re-enable it.
+
 - `optimize`
 
   > Run the background dexopt job; this command will optimize the background dexopt job, which may take some time to complete.
@@ -255,7 +259,7 @@ MAGNETAR allows the user to generate a secure key that will be used to register 
 
 - `generate`
 
-  > This option has two modes; providing an argument results in key generation from the input.
+  > Generates the MAGNETAR+ registration key.
 
 - `verify`
 
@@ -265,7 +269,6 @@ Example Usages:
 
 ```
 # magnetar --key generate
-# magnetar --key generate abc123
 # magnetar --key verify
 ```
 

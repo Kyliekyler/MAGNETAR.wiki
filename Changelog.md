@@ -8,6 +8,35 @@
 
 The purpose of this page is to give you all information about what has been changed, added, and/or removed in MAGNETAR.
 
+## 17.0.0 (QUEBEC)
+
+- Added Easter Eggs to Find (Goodluck)
+- Added Missing Reset All Database Option
+- Added Per-App Resolution Scaling (Android 12+)
+- Added Support For Alternative Gamespace
+- Adjusted Mode Configurations
+- Adjsuted Threshold Temperature Range (40-50°C from 38-48°C)
+- Fixed App Responsiveness For Some Phones
+- Fixed Feature Support Checking
+- Fixed Freeform App Detection on Android 10 and Below
+- Fixed Game Utility
+- Fixed Identical App Name Detection
+- Fixed LMK Tuning
+- Fixed Mali GPU Frequency Detection
+- Fixed Stuck-up on Config Setting/Resetting
+- Improved App Detection
+- Improved CLI Command Handling
+- Improved Init Asyncrhonous Process Execution
+- Improved Module Security
+- Improved Module Start-up Time
+- Improved Preload Functionality
+- Improved Process Handling
+- Improved Resolution Scaling
+- Moved to Semantic Versioning
+- Reduced Module Size
+- Miscellaneaous Fixes and Improvements
+- Updated LICENSE to CC BY-NC-ND 4.0
+
 ## PAPA (221992050)
 
 - Added Ability To Reset Configuration Per Option
