@@ -8,6 +8,21 @@
 
 The purpose of this page is to give you all information about what has been changed, added, and/or removed in MAGNETAR.
 
+## 18.0.0 (ROMEO)
+
+- Added Global Refresh Rate Setter
+- Adjusted LMK Tuning Aggressiveness
+- Adjusted Cooldown Mode Aggressiveness
+- Adjusted Minimum Required Magisk Version to v23
+- Fixed Automatic ART Optimization Disabler
+- Fixed Game Dashboard Profiles
+- Fixed Automatic ART Optimization Trigger
+- Fixed Refresh-Rate Setting
+- Improved Security
+- Improved Config Readability
+- Updated Copyright Notice
+- Updated Dependencies
+
 ## 17.0.0 (QUEBEC)
 
 - Added Easter Eggs to Find (Goodluck)
