@@ -450,7 +450,7 @@ Removing:
 
 <h2 id="refresh-rate">📱 | Refresh-rate</h2>
 
-MAGNETAR allows the user to customize the refresh rate for each application. This does not apply to devices that do not support multiple screen refresh rates. This option can also be synchronized, enabled, and disabled.
+MAGNETAR allows the user to customize the refresh rate for each application and/or globally. This does not apply to devices that do not support multiple screen refresh rates. This option can also be synchronized, enabled, and disabled.
 
 - `enable`
 
@@ -466,12 +466,12 @@ MAGNETAR allows the user to customize the refresh rate for each application. Thi
 
 - `integer` (According to device refresh-rates)
 
-  > Sets an application's refresh rate. This option may also be available for dynamic refresh-rate.
+  > Sets the devices' refresh rate. This option may also be available for dynamic refresh-rate.
 
 Example Usage:
 
 ```
-# magnetar --refresh-rate sync
+# magnetar --refresh-rate 60-120
 ```
 
 <h4 id="refresh-rate-profiling">✏️ | Profiling</h4>
