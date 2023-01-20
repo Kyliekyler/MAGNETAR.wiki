@@ -27,5 +27,6 @@ App preloading, automated ART optimization, higher threshold limits that can be 
 - \[\[EULA\]\]
 - \[\[FAQs\]\]
 - \[\[Registration\]\]
+- \[\[Bug Bounty Program\]\]
 
 **Note:** Using MAGNETAR may necessitate some basic terminal knowledge in order to configure it to your liking.
