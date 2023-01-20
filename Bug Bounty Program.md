@@ -38,7 +38,7 @@ Reports should emphasize the vulnerability's **security-related** severity and i
 
 ## Program Scope
 
-Any **other bug** (e.g. usability, interface, etc.) that has no impact on security should be reported on our dedicated public [bug tracking channel](https://github.com/Kyliekyler/MAGNETAR/wiki/Documentation#bugreport) instead.
+Any **other bug** (e.g. usability, interface, etc.) that has no impact on security should be reported on our dedicated public [bug tracking channel](https://telegram.dog/MAGNETARBUGREPORT) instead.
 
 ## Submission
 

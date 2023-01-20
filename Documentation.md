@@ -94,7 +94,7 @@ Example Usages:
 
 <h2 id="bugreport">🐞 | Bugreport</h2>
 
-MAGNETAR allows users to send a bugreport directly from its CLI; however, user must have an active internet connection to send the file to the [bugreport channel](https://telegram.dog/MAGNETARBUGREPORT).
+MAGNETAR allows users to send a bugreport directly from its CLI; however, user must have an active internet connection to send the file to the [bugreport channel](https://telegram.dog/MAGNETARBUGREPORT). Security-related issues must be reported in accordance to the [Bug Bounty Program](https://github.com/Kyliekyler/MAGNETAR/wiki/Bug-Bounty-Program).
 
 Example Usage:
 
