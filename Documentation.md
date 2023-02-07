@@ -57,14 +57,40 @@ ART performs better than JIT (just-in-time) compilation into bytecode because it
   > Recompile native app code to specific profiles; this command requires MAGNETAR+ to function. This allows the user to select optimization profiles such as the ones listed below:
 
   - `balance`
+
+    > Provides a balance between performance and memory usage.
+
   - `everything`
+
+    > Has the most optimizations enabled, which results in the best performance but also the largest memory usage.
+
   - `everything-profile`
+
+    > A version of the Everything profile that has additional optimizations based on profiling data collected during runtime.
+
   - `size`
+
+    > Has optimizations enabled that result in smaller memory usage at the cost of some performance.
+
   - `size-profile`
+
+    > A version of the Size profile that has additional optimizations based on profiling data collected during runtime.
+
   - `space`
+
+    > Has optimizations enabled that result in smaller memory usage, such as more aggressive garbage collection.
+
   - `space-profile`
+
+    > A version of the Space profile that has additional optimizations based on profiling data collected during runtime.
+
   - `speed`
+
+    > Has optimizations enabled that result in faster performance but with a larger memory footprint.
+
   - `speed-profile`
+
+    > A version of the Speed profile that has additional optimizations based on profiling data collected during runtime.
 
 Exanple Usages:
 
@@ -130,6 +156,7 @@ MAGNETAR allows users to manage and view saved data for per-app profiles such as
   - `renderer`
   - `thermal`
   - `threshold`
+  - `touch-rate`
 
 Example Usages:
 
@@ -145,23 +172,23 @@ In doze mode, the system tries to save battery life by limiting app access to ne
 
 - `default`
 
-  > Device default doze profile.
+  > Strikes a balance between conserving battery life and allowing important notifications and updates to come through.
 
 - `light`
 
-  > A light doze profile that has no effect on normal usage.
+  > Prioritizes battery conservation over allowing notifications and updates to come through.
 
 - `moderate`
 
-  > In exchange for a little more saving, notification can be slightly delayed.
+  > Strikes a balance between conserving battery life and allowing important notifications and updates to come through, with a slightly higher emphasis on battery conservation.
 
 - `aggressive`
 
-  > System checks and processes will be delayed to allow for deeper device sleep.
+  > Prioritizes battery conservation over allowing notifications and updates to come through, and may be more restrictive in terms of which notifications and updates are allowed.
 
 - `extreme`
 
-  > Prioritizes power savings with a significant impact on background tasks.
+  > Prioritizes battery conservation above all else and may be very restrictive in terms of which notifications and updates are allowed.
 
 Example Usage:
 
@@ -410,23 +437,23 @@ MAGNETAR gives the user the ability to manage RAM in a variety of ways. This can
 
 - `dynamic`
 
-  > Improves overall RAM management based on how much RAM is currently in use.
+  > Adjusts the LMK behavior based on the amount of free RAM available on the system.
 
 - `balance`
 
-  > Balanced memory management based on actual device RAM.
+  > Strikes a balance between conserving memory and preserving system performance.
 
 - `light`
 
-  > Non-aggressive memory management that is suitable for multitasking.
+  > Prioritizes preserving system performance over conserving memory and may be less aggressive in killing processes.
 
 - `moderate`
 
-  > Balance-like but with more aggressive memory management.
+  > Strikes a balance between conserving memory and preserving performance, with a slightly higher emphasis on memory conservation.
 
 - `aggressive`
 
-  > Aggressive memory management that closes background tasks more frequently.
+  > Prioritizes conserving memory over preserving performance and may be more aggressive in killing processes.
 
 Example Usage:
 
@@ -494,15 +521,15 @@ MAGNETAR allows the user to configure the renderer, even per application. It can
 
 - `opengl`
 
-  > This renderer is primarily set as the default for Android, providing balanced performance between 2D and 3D rendering.
+  > Is a cross-platform, royalty-free 3D graphics API that is widely used on Android devices. It is compatible with a wide range of hardware and provides support for advanced features such as shaders, textures, and lighting.
 
 - `skiagl`
 
-  > This renderer performs better in 2D but not in 3D screen element rendering.
+  > Is an OpenGL-based 2D graphics library that is used by many Android applications. It is designed for high performance and provides support for anti-aliasing, blending, and gradients.
 
 - `vulkan`
 
-  > This renderer will perform better at 3D rendering, giving user an advantage in the 3D space that is commonly used in games, but 2D rendering will be inferior to SkiaGL and OpenGL.
+  > Is a low-level, cross-platform 3D graphics API that is designed for high performance and efficient use of modern graphics hardware. It provides developers with direct control over the GPU, making it ideal for demanding applications such as gaming and virtual reality.
 
 - `disable`
 
@@ -605,7 +632,48 @@ Removing:
 With MAGNETAR, the user can change the threshold to delay or advance cooldown mode activation. This only allows for a temperature range of 40-50 degrees Celsius, and the base threshold is subtracted by 3 when charging. This option is also available per application, but it is only available to MAGNETAR+ users.
 
 - `40-50`
+
   > The threshold value at which MAGNETAR's cooldown mode feature is activated. Setting threshold value to 49 or 50 would require MAGNETAR+.
+
+Example Usage:
+
+```
+# magnetar --threshold 45
+```
+
+<h4 id="threshold-profiling">✏️ | Profiling</h4>
+
+Adding:
+
+```
+# magnetar --threshold set <profile> <com.package.name>
+```
+
+Removing:
+
+```
+# magnetar --threshold unset <com.package.name>
+```
+
+<h2 id="touch-rate">🌡️ | Touch-rate</h2>
+
+With MAGNETAR, the user can change the threshold to delay or advance cooldown mode activation. This only allows for a temperature range of 40-50 degrees Celsius, and the base threshold is subtracted by 3 when charging. This option is also available per application, but it is only available to MAGNETAR+ users.
+
+- `default`
+
+  > The default touch sensitivity is the standard level of responsiveness set by the manufacturer. It is a balanced setting that provides a good balance of sensitivity and accuracy.
+
+- `low`
+
+  > This profile reduces the touch sensitivity to make it easier for users with less dexterity to interact with the screen. It can also help prevent accidental touches.
+
+- `medium`
+
+  > This profile provides a slightly higher level of touch sensitivity than the default profile. This can be useful for users who prefer a more responsive screen, but still want to maintain a good level of accuracy.
+
+- `high`
+
+  > The high touch sensitivity profile provides the maximum level of responsiveness, making it easier to quickly interact with the screen. However, this setting may also result in more accidental touches and a decreased level of accuracy.
 
 Example Usage:
 

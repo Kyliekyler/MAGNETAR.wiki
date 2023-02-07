@@ -10,8 +10,8 @@ MAGNETAR invites developers and security researchers to audit its functionality 
 
 Any security issues discovered should be reported to [Kyliekyler](https://telegram.dog/+rXrX0QhCGmczODJl). All reports that meet the [conditions](#Rules-and-Principles) and [scope](#Program-Scope) indicated below and result in code or configuration changes are eligible for the bounty.
 
-
 ## Rules and Principles
+
 In general, MAGNETAR's bug bounty program aims to improve security by utilizing new and current penetration testing techniques. We expect security specialists to use common sense and act in good faith when conducting investigations in accordance with this concept - the following is a non-exhaustive set of rules that always apply:
 
 - Your testing **must not infringe any laws** or have a **harmful impact** on other users.
@@ -28,11 +28,11 @@ Reports should emphasize the vulnerability's **security-related** severity and i
 
 1. Key or session hijacking caused by external **malware** affecting the operating system
 
-2. Irrelevant scanner or automated tool reports
+1. Irrelevant scanner or automated tool reports
 
-3. Attacks that necessitate physical access to the user's device
+1. Attacks that necessitate physical access to the user's device
 
-4. Vulnerabilities that are not repeatable due to obsolete or allegedly faulty versions of software
+1. Vulnerabilities that are not repeatable due to obsolete or allegedly faulty versions of software
 
 > An issue may only be submitted **once**. Duplicate issues submitted by the same person or several people do not qualify; only the first report will be examined.
 
