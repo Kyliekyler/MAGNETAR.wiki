@@ -655,9 +655,9 @@ Removing:
 # magnetar --threshold unset <com.package.name>
 ```
 
-<h2 id="touch-rate">🌡️ | Touch-rate</h2>
+<h2 id="touch-rate">👇 | Touch-rate</h2>
 
-With MAGNETAR, the user can change the threshold to delay or advance cooldown mode activation. This only allows for a temperature range of 40-50 degrees Celsius, and the base threshold is subtracted by 3 when charging. This option is also available per application, but it is only available to MAGNETAR+ users.
+MAGNETAR allows users to adjust the touch-rate on their device, which can improve the overall touch experience. It also offers per-app touch rate profiling, allowing users to configure different touch rates for different applications for those who have registered with MAGNETAR+. This can improve touch response, particularly for apps that demand faster touch input processing. Touch-rate refers to the pace at which the device registers and processes touch inputs, thus raising the touch-rate can result in faster and more responsive touch interactions.
 
 - `default`
 
@@ -678,10 +678,10 @@ With MAGNETAR, the user can change the threshold to delay or advance cooldown mo
 Example Usage:
 
 ```
-# magnetar --threshold 45
+# magnetar --touch-rate medium
 ```
 
-<h4 id="threshold-profiling">✏️ | Profiling</h4>
+<h4 id="touch-rate-profiling">✏️ | Profiling</h4>
 
 Adding:
 
