@@ -66,7 +66,7 @@ ART performs better than JIT (just-in-time) compilation into bytecode because it
 
   - `everything-profile`
 
-    > A version of the Everything profile that has additional optimizations based on profiling data collected during runtime.
+    > A version of the `everything` profile that has additional optimizations based on profiling data collected during runtime.
 
   - `size`
 
@@ -74,7 +74,7 @@ ART performs better than JIT (just-in-time) compilation into bytecode because it
 
   - `size-profile`
 
-    > A version of the Size profile that has additional optimizations based on profiling data collected during runtime.
+    > A version of the `size` profile that has additional optimizations based on profiling data collected during runtime.
 
   - `space`
 
@@ -82,7 +82,7 @@ ART performs better than JIT (just-in-time) compilation into bytecode because it
 
   - `space-profile`
 
-    > A version of the Space profile that has additional optimizations based on profiling data collected during runtime.
+    > A version of the `space` profile that has additional optimizations based on profiling data collected during runtime.
 
   - `speed`
 
@@ -90,7 +90,7 @@ ART performs better than JIT (just-in-time) compilation into bytecode because it
 
   - `speed-profile`
 
-    > A version of the Speed profile that has additional optimizations based on profiling data collected during runtime.
+    > A version of the `speed` profile that has additional optimizations based on profiling data collected during runtime.
 
 Exanple Usages:
 
