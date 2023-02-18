@@ -26,25 +26,25 @@ The following parameters are used in the configuration file:
 
 - `CPU_FREQUENCY`
 
-  > This variable sets CPU Frequency Scaling in percentile format and is capped to lowest limit of 1.4GHz.
+  > This parameter sets CPU Frequency Scaling in percentile format and is capped to lowest limit of 1.4GHz.
 
 - `GPU_FREQUENCY`
 
-  > This variable sets GPU Frequency Scaling in percentile format.
+  > This parameter sets GPU Frequency Scaling in percentile format.
 
 - `IB_FREQUENCY`
 
-  > This variable sets Input Boost Frequency Scaling in percentile format and is capped to lowest limit of 1GHz.
+  > This parameter sets Input Boost Frequency Scaling in percentile format and is capped to lowest limit of 1GHz.
 
 - `WRITE`
 
-  > This variable is used in conjunction with a path to a file that will be modified.
+  > This parameter is used in conjunction with a path to a file that will be modified.
 
 - `LOOP`
 
-  > This variable is used in conjunction with a path to a file that will be modified in a loop.
+  > This parameter is used in conjunction with a path to a file that will be modified in a loop.
 
-Note: These parameters accepts only 1 or 6 arguments any more or less than that will be removed automatically.
+These parameters accepts only 1 or 6 arguments any more or less than that will be removed automatically. The 6 arguments represents the mode as follow: endurance+, endurance, balance, balance+, extreme, and game. Setting only 1 argument will be defined as default for all modes.
 
 It is recommended that your configuration file *adhere to the following standard template*, including spacing:
 
