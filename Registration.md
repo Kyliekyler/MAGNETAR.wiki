@@ -27,6 +27,6 @@ If these options are not available, please contact [Kyliekyler](https://telegram
 
 The key verification process is performed just once per device registration. MAGNETAR PAPA and/or newer are required to generate the key by typing `magnetar --key generate` into the terminal; once completed, the key must be sent to [Kyliekyler](https://telegram.dog/+rXrX0QhCGmczODJl) and wait for it to be added to the registered user list before being verified with `magnetar --key verify`.
 
-## Termination
+### Termination
 
 We may terminate or suspend access to MAGNETAR+ immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms in the \[\[EULA\]\].

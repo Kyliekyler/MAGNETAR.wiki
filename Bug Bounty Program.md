@@ -10,7 +10,7 @@ MAGNETAR invites developers and security researchers to audit its functionality 
 
 Any security issues discovered should be reported to [Kyliekyler](https://telegram.dog/+rXrX0QhCGmczODJl). All reports that meet the [conditions](#Rules-and-Principles) and [scope](#Program-Scope) indicated below and result in code or configuration changes are eligible for the bounty.
 
-## Rules and Principles
+### Rules and Principles
 
 In general, MAGNETAR's bug bounty program aims to improve security by utilizing new and current penetration testing techniques. We expect security specialists to use common sense and act in good faith when conducting investigations in accordance with this concept - the following is a non-exhaustive set of rules that always apply:
 
@@ -22,7 +22,7 @@ In general, MAGNETAR's bug bounty program aims to improve security by utilizing 
 
 > MAGNETAR will not take legal action against anyone who conducts proper vulnerability research and disclosure in accordance with our policies.
 
-## Non-qualifying Issues
+### Non-qualifying Issues
 
 Reports should emphasize the vulnerability's **security-related** severity and impact. The following is a non-exhaustive list of concerns that **do not** normally qualify for our program.
 
@@ -36,11 +36,11 @@ Reports should emphasize the vulnerability's **security-related** severity and i
 
 > An issue may only be submitted **once**. Duplicate issues submitted by the same person or several people do not qualify; only the first report will be examined.
 
-## Program Scope
+### Program Scope
 
 Any **other bug** (e.g. usability, interface, etc.) that has no impact on security should be reported on our dedicated public [bug tracking channel](https://telegram.dog/MAGNETARBUGREPORT) instead.
 
-## Submission
+### Submission
 
 If you discovered an issue that is [in scope](#Program-Scope), [eligible](#Non-qualifying-Issues), and discovered in compliance with our [criteria](#Rules-and-Principles), please report it to [Kyliekyler](https://telegram.dog/+rXrX0QhCGmczODJl).
 
@@ -62,6 +62,6 @@ We want all reports to be written in English and to **adhere to a standard templ
 [Preconditions, tools utilized, media evidence, session and timestamps when needed]
 ```
 
-## Prize
+### Prize
 
 Valid reports that result in a change in code or configuration are eligible for a complimentary **MAGNETAR+ subscription.** We reserve the right, at our sole discretion, to decide the legitimacy for each report.

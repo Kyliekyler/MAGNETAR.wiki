@@ -10,7 +10,7 @@ MAGNETAR is an all-in-one kernel tweaker that aims to provide an optimal experie
 
 ### Features:
 
-Advanced Kernel Tweaking - This features automated frequency managing, CPU and GPU boosting, and the option to customize per-app settings including modes, RAM management, deactivate or enable thermals, set custom resolution, and much more...
+Advanced Kernel Tweaking - This features automated frequency managing, CPU and GPU boosting, and the option to customize per-app settings including RAM management, deactivate or enable thermals, set custom resolution, and much more...
 
 ## What about MAGNETAR+?
 
@@ -28,5 +28,6 @@ App preloading, automated ART optimization, higher threshold limits that can be 
 - \[\[FAQs\]\]
 - \[\[Registration\]\]
 - \[\[Bug Bounty Program\]\]
+- \[\[Advanced User Guide\]\]
 
 **Note:** Using MAGNETAR may necessitate some basic terminal knowledge in order to configure it to your liking.

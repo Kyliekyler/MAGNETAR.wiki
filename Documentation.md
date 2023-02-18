@@ -4,11 +4,11 @@
 
 [![MAGNEPEDIA](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FKyliekyler%2FMAGNETAR%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=wikipedia.svg&icon_color=%23E7E7E7&title=Wiki+Views&edge_flat=false)](https://github.com/Kyliekyler/MAGNETAR/wiki)
 
-<h2>Documentation & Manual</h2>
+## Documentation & Manual
 
 The purpose of this page is to give you all information about MAGNETAR.
 
-<h2 id="initialization">🔘 | Initialization</h2>
+<h3 id="initialization">🔘 | Initialization</h3>
 
 MAGNETAR requires root privileges to operate. Before entering any MAGNETAR CLI commands, the user must first grant root permission to the terminal emulator using the `su` command. Example commands that are executed under `#` prefix are executed with root permission.
 
@@ -21,7 +21,7 @@ $ su
 $ su -c magnetar --manual
 ```
 
-<h2 id="machine-learning">🧠 | AI</h2>
+<h3 id="machine-learning">🧠 | AI</h3>
 
 MAGNETAR employs a machine learning algorithm to improve overall user experience by adapting how things are set and/or controlled based on how user interact with the device.
 
@@ -40,7 +40,7 @@ Example Usages:
 # magnetar --ai reset
 ```
 
-<h2 id="android-runtime">⚙️ | Android Runtime</h2>
+<h3 id="android-runtime">⚙️ | Android Runtime</h3>
 
 ART performs better than JIT (just-in-time) compilation into bytecode because it uses AOT (ahead-of-time) compilation into native code. ART can be configured to perform this optimization in a variety of ways.
 
@@ -99,26 +99,7 @@ Exanple Usages:
 # magnetar --art profile speed-profile
 ```
 
-<h2 id="backup">📀 | Backup</h2>
-
-MAGNETAR allows the user to save a backup of all configuration settings.
-
-- `export`
-
-  > Back up user configuration in the MAGNETAR folder on the internal storage.
-
-- `import`
-
-  > Select and restore backup; all of the previous data will be restored.
-
-Example Usages:
-
-```
-# magnetar --backup import
-# magnetar --backup export
-```
-
-<h2 id="bugreport">🐞 | Bugreport</h2>
+<h3 id="bugreport">🐞 | Bugreport</h3>
 
 MAGNETAR allows users to send a bugreport directly from its CLI; however, user must have an active internet connection to send the file to the [bugreport channel](https://telegram.dog/MAGNETARBUGREPORT). Security-related issues must be reported in accordance to the [Bug Bounty Program](https://github.com/Kyliekyler/MAGNETAR/wiki/Bug-Bounty-Program).
 
@@ -128,7 +109,59 @@ Example Usage:
 # magnetar --bugreport
 ```
 
-<h2 id="database">🗃️ | Database</h2>
+<h3 id="config">📀 | Config</h3>
+
+MAGNETAR allows the user to backup, restore, load, unload, and share their settings. Sharing configuration allows several users to use the device-tailored configuration on their device, but it requires an internet connection to be able to share the file. The shared configuration can be obtained in the [config channel](https://telegram.dog/MAGNETARCONFIG). Advanced users should see the [Guide for Custom Configuration](https://github.com/Kyliekyler/MAGNETAR/wiki/Advanced-User-Guide).
+
+- `export`
+
+  > Back up user configuration in the MAGNETAR folder on the internal storage.
+
+- `import`
+
+  > Selece and choose what to be restored as the one listed below:
+
+  - `all`
+
+    > Restores all configuration from the chosen file.
+
+  - `ai`
+
+    > Restore the machine learning learn-rates from the file.
+
+  - `custom`
+
+    > Restore custom configuration from the file.
+
+  - `database`
+
+    > Restore all per-app profiling from the file.
+
+  - `user`
+
+    > Restore only the common configuration such as mode, thermal, etc. from the file.
+
+- `load`
+
+  > Loads the custom-made configuration from MAGNETAR folder on internal storage.
+
+- `unload`
+
+  > Unloads the custom configuration and not to be used by MAGNETAR.
+
+- `view`
+
+  > View loaded custom configuration.
+
+Example Usages:
+
+```
+# magnetar --config import all
+# magnetar --config export
+# magnetar --config load file
+```
+
+<h3 id="database">🗃️ | Database</h3>
 
 MAGNETAR allows users to manage and view saved data for per-app profiles such as renderer, refresh rate, kcal, and others...
 
@@ -166,7 +199,7 @@ Example Usages:
 # magnetar --database reset renderer
 ```
 
-<h2 id="doze">💤 | Doze</h2>
+<h3 id="doze">💤 | Doze</h3>
 
 In doze mode, the system tries to save battery life by limiting app access to network and CPU-intensive services. It also prevents apps from connecting to the network and postpones their jobs, syncs, and standard alarms. With MAGNETAR, users can select a preset profile to help them restrict apps with varying intensities, as shown below:
 
@@ -196,7 +229,7 @@ Example Usage:
 # magnetar --doze aggressive
 ```
 
-<h2 id="fast-charge">⚡ | Fast Charge</h2>
+<h3 id="fast-charge">⚡ | Fast Charge</h3>
 
 MAGNETAR allows compatible kernels to enable or disable the force fast charging feature; enabling this feature may cause the device to overheat due to the faster charging speed.
 
@@ -214,7 +247,7 @@ Example Usage:
 # magnetar --fastcharge disable
 ```
 
-<h2 id="game-utility">🎮 | Game Utility</h2>
+<h3 id="game-utility">🎮 | Game Utility</h3>
 
 MAGNETAR enables a game dashboard-like experience for a more immersive gaming experience.
 
@@ -232,7 +265,7 @@ Example Usage:
 # magnetar --game enable
 ```
 
-<h2 id="kcal">🎨 | KCAL</h2>
+<h3 id="kcal">🎨 | KCAL</h3>
 
 MAGNETAR allows users to select different color profiles for the device's screen as well as set per-app color profiles; however, setting per-app color profiles requires MAGNETAR+.
 
@@ -280,7 +313,7 @@ Removing:
 # magnetar --kcal unset <com.package.name>
 ```
 
-<h2 id="key">🔑 | Key</h2>
+<h3 id="key">🔑 | Key</h3>
 
 MAGNETAR allows the user to generate a secure key that will be used to register for MAGNETAR+ and/or check the status of the registration.
 
@@ -299,7 +332,7 @@ Example Usages:
 # magnetar --key verify
 ```
 
-<h2 id="log">📋 | Log</h2>
+<h3 id="log">📋 | Log</h3>
 
 MAGNETAR allows users to view and/or export logs as needed.
 
@@ -322,7 +355,7 @@ Example Usages:
 # magnetar --log export
 ```
 
-<h2 id="modes">📳 | Modes</h2>
+<h3 id="modes">📳 | Modes</h3>
 
 MAGNETAR enables user to run and/or configure modes per application. Cooldown and sleep modes, for example, cannot be overridden.
 
@@ -382,7 +415,7 @@ Removing:
 # magnetar --mode unset <com.package.name>
 ```
 
-<h2 id="notification">📌 | Notification</h2>
+<h3 id="notification">📌 | Notification</h3>
 
 The user has the option to disable or enable the MAGNETAR notification service.
 
@@ -400,7 +433,7 @@ Example Usage:
 # magnetar --notification disable
 ```
 
-<h2 id="powersave">🔋 | Powersave</h2>
+<h3 id="powersave">🔋 | Powersave</h3>
 
 With MAGNETAR, user can set an automatic power saver between 0 and 50 percent battery capacity.
 
@@ -413,7 +446,7 @@ Example Usage:
 # magnetar --powersave 25
 ```
 
-<h2 id="preload">⌛ | Preload</h2>
+<h3 id="preload">⌛ | Preload</h3>
 
 With MAGNETAR, the user can preload applications in physical RAM, which speeds up read speeds. This feature requires MAGNETAR+ to function.
 
@@ -431,7 +464,7 @@ Example Usage:
 # magnetar --preload unload <com.package.name>
 ```
 
-<h2 id="lmk">🗄️ | RAM</h2>
+<h3 id="lmk">🗄️ | RAM</h3>
 
 MAGNETAR gives the user the ability to manage RAM in a variety of ways. This can also be configured per application, but only if the user is registered with MAGNETAR+.
 
@@ -475,7 +508,7 @@ Removing:
 # magnetar --ram unset <com.package.name>
 ```
 
-<h2 id="refresh-rate">📱 | Refresh-rate</h2>
+<h3 id="refresh-rate">📱 | Refresh-rate</h3>
 
 MAGNETAR allows the user to customize the refresh rate for each application and/or globally. This does not apply to devices that do not support multiple screen refresh rates. This option can also be synchronized, enabled, and disabled.
 
@@ -515,7 +548,7 @@ Removing:
 # magnetar --refresh-rate unset <com.package.name>
 ```
 
-<h2 id="renderer">🖼️ | Renderer</h2>
+<h3 id="renderer">🖼️ | Renderer</h3>
 
 MAGNETAR allows the user to configure the renderer, even per application. It can also be turned off.
 
@@ -555,7 +588,7 @@ Removing:
 # magnetar --renderer unset <com.package.name>
 ```
 
-<h2 id="resolution">📲 | Resolution</h2>
+<h3 id="resolution">📲 | Resolution</h3>
 
 MAGNETAR allows the user to reduce the device's resolution, freeing up GPU resources for improved rendering performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it. This option can also be set per application for Android 12 or newer devices registered with MAGNETAR+.
 
@@ -595,7 +628,7 @@ Removing:
 # magnetar --resolution unset <com.package.name>
 ```
 
-<h2 id="thermal">🔥 | Thermal</h2>
+<h3 id="thermal">🔥 | Thermal</h3>
 
 With MAGNETAR, the user can disable or enable system thermals. Disabling may improve performance, but it may cause the phone to heat up faster and degrade battery life more quickly over time. Furthermore, for safety reasons, disabling thermals does not disable MAGNETAR cooldown mode. This option is also available per application, but it is only available to MAGNETAR+ users.
 
@@ -627,7 +660,7 @@ Removing:
 # magnetar --thermal unset <com.package.name>
 ```
 
-<h2 id="threshold">🌡️ | Threshold</h2>
+<h3 id="threshold">🌡️ | Threshold</h3>
 
 With MAGNETAR, the user can change the threshold to delay or advance cooldown mode activation. This only allows for a temperature range of 40-50 degrees Celsius, and the base threshold is subtracted by 3 when charging. This option is also available per application, but it is only available to MAGNETAR+ users.
 
@@ -655,7 +688,7 @@ Removing:
 # magnetar --threshold unset <com.package.name>
 ```
 
-<h2 id="touch-rate">👇 | Touch-rate</h2>
+<h3 id="touch-rate">👇 | Touch-rate</h3>
 
 MAGNETAR allows users to adjust the touch-rate on their device, which can improve the overall touch experience. It also offers per-app touch rate profiling, allowing users to configure different touch rates for different applications for those who have registered with MAGNETAR+. This can improve touch response, particularly for apps that demand faster touch input processing. Touch-rate refers to the pace at which the device registers and processes touch inputs, thus raising the touch-rate can result in faster and more responsive touch interactions.
 
@@ -695,9 +728,9 @@ Removing:
 # magnetar --threshold unset <com.package.name>
 ```
 
-<h2 id="update">🔄 | Update</h2>
+<h3 id="update">🔄 | Update</h3>
 
-MAGNETAR allows users to install/check updates and switch between stable, beta, and canary update channels. However, only MAGNETAR+ users can install the update from the CLI and/or switch to the canary channel.
+MAGNETAR allows users to install/check updates and switch between stable and pre-release update channels. However, only MAGNETAR+ users can install the update from the CLI and/or switch to the pre-release channel.
 
 - `check`
 
@@ -707,13 +740,9 @@ MAGNETAR allows users to install/check updates and switch between stable, beta, 
 
   > Switch updates channel to stable.
 
-- `beta`
+- `pre-release`
 
-  > Switch updates channel to beta.
-
-- `canary`
-
-  > Switch updates channel to canary. Switching to canary channel requires MAGNETAR+.
+  > Switch updates channel to pre-release. Switching to pre-release channel requires MAGNETAR+.
 
 Example Usage:
 
@@ -721,7 +750,7 @@ Example Usage:
 # magnetar --update check
 ```
 
-<h2 id="user">👤 | User</h2>
+<h3 id="user">👤 | User</h3>
 
 MAGNETAR allows users to check and manage user configurations.
 
@@ -739,7 +768,7 @@ Example Usage:
 # magnetar --user view
 ```
 
-<h2 id="cli">🆘 | CLI</h2>
+<h3 id="cli">🆘 | CLI</h3>
 
 Can't seem to find what you're looking for or getting an error message? Some of the commands in the wiki may not be available for all MAGNETAR versions, but it is equipped with a manual to guide users based on the version they have.
 

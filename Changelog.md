@@ -8,7 +8,31 @@
 
 The purpose of this page is to give you all information about what has been changed, added, and/or removed in MAGNETAR.
 
-## 18.0.0 (ROMEO)
+### 19.0.0 (SIERRA)
+
+- Added FPS Information on Log
+- Added Unit of Seconds on Log Timestamp
+- Added Touch Rate Changer
+- Added Custom Configuration Support
+- Added Configuration Sharing
+- Added Game Mode to Regular Users
+- Added More Games on Database
+- Added Bugreport Passthrough on Engine Failure
+- Fixed Feature Support Checking at Kernel Change
+- Fixed Endurance+ Mode for MIUI
+- Fixed Mode Switching
+- Fixed Memory Leak
+- Fixed Connection Issues
+- Improved Tuning Profiles
+- Improved App Parsing
+- Improved Efficiency
+- Improved Machine Learning Algorithm
+- Removed 32bit Device Support
+- Removed Per-App Profile for Regular Users
+- Removed Beta Update Channel
+- Micellaneous Fixes and Improvements
+
+### 18.0.0 (ROMEO)
 
 - Added Global Refresh Rate Setter
 - Adjusted LMK Tuning Aggressiveness
@@ -23,7 +47,7 @@ The purpose of this page is to give you all information about what has been chan
 - Updated Copyright Notice
 - Updated Dependencies
 
-## 17.0.0 (QUEBEC)
+### 17.0.0 (QUEBEC)
 
 - Added Easter Eggs to Find (Goodluck)
 - Added Missing Reset All Database Option
@@ -52,7 +76,7 @@ The purpose of this page is to give you all information about what has been chan
 - Miscellaneaous Fixes and Improvements
 - Updated LICENSE to CC BY-NC-ND 4.0
 
-## PAPA (221992050)
+### PAPA (221992050)
 
 - Added Ability To Reset Configuration Per Option
 - Added App Preloading Feature
@@ -84,7 +108,7 @@ The purpose of this page is to give you all information about what has been chan
 - Improved Updater Feature
 - Miscellaneous Fixes And Improvements
 
-## OSCAR (220731055)
+### OSCAR (220731055)
 
 - Added Ability To Set Refresh-Rate Per App
 - Added Ability To Set Custom Resolution
@@ -110,7 +134,7 @@ The purpose of this page is to give you all information about what has been chan
 - Command Changes, See `magnetar --manual`
 - Miscellaneous Bug Fixes And Improvements
 
-## NOVEMBER (2111302240)
+### NOVEMBER (2111302240)
 
 - Implemented Machine Learning
 - Added Ability To Set Renderer Per App
@@ -129,7 +153,7 @@ The purpose of this page is to give you all information about what has been chan
 - Removed Dynamic Database
 - Miscellaneous Bug Fixes And Improvements
 
-## MIKE (2108121200)
+### MIKE (2108121200)
 
 - Added ART Optimization
 - Added Configurable Auto Endurance+ Mode
@@ -150,7 +174,7 @@ The purpose of this page is to give you all information about what has been chan
 - Improved Overall Stability
 - Miscellaneous Bug Fixes And Improvements
 
-## LIMA (2105031710)
+### LIMA (2105031710)
 
 - Added MAGNETAR CLI
 - Added MAGNEPEDIA (Wiki)
@@ -175,7 +199,7 @@ The purpose of this page is to give you all information about what has been chan
 - Optimized Endurance+ and Cooldown Mode
 - Miscellaneous Bug Fixes and Improvements
 
-## KILO (2101290110)
+### KILO (2101290110)
 
 - Proper Android 11 Support
 - Compiled w/ Clang 11
@@ -208,7 +232,7 @@ The purpose of this page is to give you all information about what has been chan
 - Optimized Performance & AIE Runtime Experience
 - Various Bug Fixes & Stability Improvements
 
-## JULIET (2010052351)
+### JULIET (2010052351)
 
 - Added Android 11 Support
 - Compiled w/ Clang 10.0.1
@@ -226,7 +250,7 @@ The purpose of this page is to give you all information about what has been chan
 - Optimized Overall Performance
 - Various Bug Fixes & Stability Improvements
 
-## INDIA (2006121454)
+### INDIA (2006121454)
 
 - Added Config Backup
   - Restores Default Config On Uninstall
@@ -240,7 +264,7 @@ The purpose of this page is to give you all information about what has been chan
 - Improved Charge Mode Algorithm
 - Various Bug Fixes
 
-## HOTEL (2005050000)
+### HOTEL (2005050000)
 
 - Compiled w/ GCC 9
   - LTO & O3 Optimization Enabled
@@ -281,7 +305,7 @@ The purpose of this page is to give you all information about what has been chan
 - Updated Conflict Library
 - Stability Improvements
 
-## GOLF (2004020115)
+### GOLF (2004020115)
 
 - Introduction of Modes
   - Adaptive
@@ -303,7 +327,7 @@ The purpose of this page is to give you all information about what has been chan
 - Removed Unnecessary Script
 - Various Bug Fixes & Improvements
 
-## FOXTROT (1910121000)
+### FOXTROT (1910121000)
 
 - Anti-Kang Parameters
 - Fully Rewritten For Efficiency
@@ -332,7 +356,7 @@ The purpose of this page is to give you all information about what has been chan
 - Better Color Adjustment
 - More...
 
-## ECHO (1909230945)
+### ECHO (1909230945)
 
 - Various Adjustments
 - Smoother Performance
@@ -355,7 +379,7 @@ The purpose of this page is to give you all information about what has been chan
 - Improved Log Checking
 - Increased Override Time To 3mins After Boot
 
-## DELTA (1909191327)
+### DELTA (1909191327)
 
 - Support for All Devices Using QComm Snapdragon SOC
 - Improved System Speed
@@ -368,7 +392,7 @@ The purpose of this page is to give you all information about what has been chan
 - Updated Props
 - Cleanup and Optimizations
 
-## CHARLIE (1909101057)
+### CHARLIE (1909101057)
 
 - Performance Improvements
 - Proper Android 10 Support
@@ -380,7 +404,7 @@ The purpose of this page is to give you all information about what has been chan
 - Improved Module Logging
 - Sound Mod Will Only Be Installed on AOSP Based Android 9 Rom (Device Specific)
 
-## BRAVO (1908312141)
+### BRAVO (1908312141)
 
 - Performance Improvements
 - Adjusted Some Tweaking Values
@@ -390,6 +414,6 @@ The purpose of this page is to give you all information about what has been chan
 - Added Better BT Libs
 - More... (Forgotten)
 
-## ALPHA (1908281710)
+### ALPHA (1908281710)
 
 - Initial Release
