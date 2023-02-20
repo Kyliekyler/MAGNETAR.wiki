@@ -46,7 +46,7 @@ The following parameters are used in the configuration file:
 
 These parameters accept just 1 or 6 arguments; any more or less will be removed automatically. The modes are represented by the following 6 arguments: endurance+, endurance, balance, balance+, extreme, and game. Setting only 1 argument will be the default value for all the modes.
 
-It is recommended that your configuration file *adhere to the following standard template*, including spacing:
+It is recommended that your configuration file **adhere to the following standard template**, including spacing:
 
 ```
 # Sample Config
