@@ -8,6 +8,17 @@
 
 The purpose of this page is to give you all information about what has been changed, added, and/or removed in MAGNETAR.
 
+### 19.1.0 (TANGO)
+
+- Added KernelSU Support
+- Fixed ML Algorithm
+- Fixed Frequency Scaling
+- Fixed Config Interpreter
+- Fixed Refresh Rate on Boot
+- Fixed Installation on Other Managers
+- Updated Module Updater to v4.0
+- Miscellaneous Fixes and Improvements
+
 ### 19.0.0 (SIERRA)
 
 - Added FPS Information on Log
