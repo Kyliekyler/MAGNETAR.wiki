@@ -468,6 +468,10 @@ Example Usage:
 
 MAGNETAR gives the user the ability to manage RAM in a variety of ways. This can also be configured per application, but only if the user is registered with MAGNETAR+.
 
+- `disable`
+
+  > Disables the LMK tuning. This option requires reboot.
+
 - `dynamic`
 
   > Adjusts the LMK behavior based on the amount of free RAM available on the system.

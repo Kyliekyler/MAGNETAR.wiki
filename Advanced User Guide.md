@@ -26,7 +26,19 @@ The following parameters are used in the configuration file:
 
 - `CPU_FREQUENCY`
 
-  > This parameter sets CPU Frequency Scaling in percentile format and is capped to lowest limit of 1.4GHz.
+  > This parameter sets CPU Frequency Scaling in percentile format.
+
+  - `SMALL_CPU_FREQUENCY`
+
+  > This parameter only sets Little Cluster CPU Frequency Scaling in percentile format.
+
+  - `BIG_CPU_FREQUENCY`
+
+  > This parameter only sets Big Cluster CPU Frequency Scaling in percentile format.
+
+  - `PRIME_CPU_FREQUENCY`
+
+  > This parameter only sets Prime Cluster CPU Frequency Scaling in percentile format.
 
 - `GPU_FREQUENCY`
 
@@ -34,7 +46,7 @@ The following parameters are used in the configuration file:
 
 - `IB_FREQUENCY`
 
-  > This parameter sets Input Boost Frequency Scaling in percentile format and is capped to lowest limit of 1GHz.
+  > This parameter sets Input Boost Frequency Scaling in percentile format.
 
 - `WRITE`
 
