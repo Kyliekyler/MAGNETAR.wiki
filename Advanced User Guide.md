@@ -30,15 +30,15 @@ The following parameters are used in the configuration file:
 
   - `SMALL_CPU_FREQUENCY`
 
-  > This parameter only sets Little Cluster CPU Frequency Scaling in percentile format.
+    > This parameter only sets Little Cluster CPU Frequency Scaling in percentile format.
 
   - `BIG_CPU_FREQUENCY`
 
-  > This parameter only sets Big Cluster CPU Frequency Scaling in percentile format.
+    > This parameter only sets Big Cluster CPU Frequency Scaling in percentile format.
 
   - `PRIME_CPU_FREQUENCY`
 
-  > This parameter only sets Prime Cluster CPU Frequency Scaling in percentile format.
+    > This parameter only sets Prime Cluster CPU Frequency Scaling in percentile format.
 
 - `GPU_FREQUENCY`
 
