@@ -359,29 +359,33 @@ Example Usages:
 
 MAGNETAR enables user to run and/or configure modes per application. Cooldown and sleep modes, for example, cannot be overridden.
 
+- `disable` (Not Recommended)
+
+  > This will disable tuning profiles and run MAGNETAR as daemon-only mode in which other functionality like kcal, refresh-rate, etc. will still work.
+
 - `adaptive` (Recommended)
 
   > This mode employs MAGNETAR's machine learning and includes all available modes; it will dynamically adjust device tuning as the ML predicts the best mode for the scenario.
 
 - `endurance+`
 
-  > This mode reduces CPU frequencies by 35% and GPU frequencies by 50%, favoring battery life over performance and giving user an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
+  > This mode reduces CPU frequencies by 25% and GPU frequencies by 50%, favoring battery life over performance and giving user an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
 
 - `endurance`
 
-  > This mode reduces CPU and GPU frequencies by about 25% and 40%, respectively, allowing user to gain an extra screen on time at the expense of performance.
+  > This mode reduces CPU and GPU frequencies by about 20% and 40%, respectively, allowing user to gain an extra screen on time at the expense of performance.
 
 - `balance`
 
-  > This mode reduces CPU frequencies by about 15% and GPU frequencies by 20%, giving user just enough performance while saving battery life.
+  > This mode reduces CPU frequencies by about 15% and GPU frequencies by 30%, giving user just enough performance while saving battery life.
 
 - `balance+`
 
-  > This mode will still reduce frequencies by 5% while increasing GPU frequencies by about 40%, enough to handle heavy tasks but not all the way through.
+  > This mode will still reduce frequencies by 5% while increasing GPU minimum frequencies to 80%, enough to handle heavy tasks but not all the way through.
 
 - `extreme`
 
-  > In this mode, the CPU frequency limiter is removed, and the GPU frequency is increased by 60% to maintain good quality performance suitable for heavy tasks and/or games at the expense of battery life.
+  > In this mode, the CPU frequency limiter is removed, and the GPU minimum frequency is increased to 90% to maintain good quality performance suitable for heavy tasks and/or games at the expense of battery life.
 
 - `game`
 
