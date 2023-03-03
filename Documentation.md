@@ -377,15 +377,15 @@ MAGNETAR enables user to run and/or configure modes per application. Cooldown an
 
 - `balance`
 
-  > This mode reduces CPU frequencies by about 15% and GPU frequencies by 30%, giving user just enough performance while saving battery life.
+  > This mode reduces CPU frequencies by about 15% and GPU frequencies by 25%, giving user just enough performance while saving battery life.
 
 - `balance+`
 
-  > This mode will still reduce frequencies by 5% while increasing GPU minimum frequencies to 80%, enough to handle heavy tasks but not all the way through.
+  > This mode will still reduce frequencies by 5% and GPU frequencies by 10%, enough to handle heavy tasks but not all the way through.
 
 - `extreme`
 
-  > In this mode, the CPU frequency limiter is removed, and the GPU minimum frequency is increased to 90% to maintain good quality performance suitable for heavy tasks and/or games at the expense of battery life.
+  > In this mode, the CPU and GPU frequency limiter is removed to maintain good quality performance suitable for heavy tasks and/or games at the expense of battery life.
 
 - `game`
 
