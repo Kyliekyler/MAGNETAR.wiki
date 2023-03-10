@@ -518,19 +518,11 @@ Removing:
 
 <h3 id="refresh-rate">📱 | Refresh-rate</h3>
 
-MAGNETAR allows the user to customize the refresh rate for each application and/or globally. This does not apply to devices that do not support multiple screen refresh rates. This option can also be synchronized, enabled, and disabled.
-
-- `enable`
-
-  > Enables the refresh-rate manager.
+MAGNETAR allows the user to customize the refresh rate for each application and/or globally. This does not apply to devices that do not support multiple screen refresh rates.
 
 - `disable`
 
   > Disables the refresh-rate manager.
-
-- `sync`
-
-  > Synchronize with the current refresh-rate of the device.
 
 - `integer` (According to device refresh-rates)
 
@@ -596,7 +588,7 @@ Removing:
 # magnetar --renderer unset <com.package.name>
 ```
 
-<h3 id="resolution">📲 | Resolution</h3>
+<h3 id="resolution">?? | Resolution</h3>
 
 MAGNETAR allows the user to reduce the device's resolution, freeing up GPU resources for improved rendering performance at the expense of graphics quality. Be aware of the setting resolution and confirm that the phone is operational before locking it. This option can also be set per application for Android 12 or newer devices registered with MAGNETAR+.
 
