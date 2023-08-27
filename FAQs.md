@@ -21,8 +21,8 @@ See More: `magnetar --manual`
 Example:
 
 ```
-su
-magnetar
+$ su
+# magnetar
 ```
 
 ### Which version is best?
@@ -39,7 +39,7 @@ magnetar
 
 ### Is MAGNETAR available for all devices?
 
-> Yes, it can be flashed on any armeabi-v7a or arm64-v8a rooted Android device using Magisk.
+> Yes, it can be flashed on any aarch64 rooted Android device using Magisk or KernelSU.
 
 ### Can I disable cooldown mode?
 
@@ -65,4 +65,4 @@ See More: [Threshold Wiki](https://github.com/Kyliekyler/MAGNETAR/wiki/Documenta
 
 ### How do I uninstall MAGNETAR?
 
-> Uninstalling is possible via the Magisk app; simply remove as you would any other module.
+> Uninstalling is possible via the Magisk or KernelSU app; simply remove as you would any other module.
