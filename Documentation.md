@@ -21,7 +21,7 @@ $ su
 $ su -c magnetar --manual
 ```
 
-<h3 id="machine-learning">🧠 | AI</h3>
+<h3 id="machine-learning">✨ | AI</h3>
 
 MAGNETAR employs a machine learning algorithm to improve overall user experience by adapting how things are set and/or controlled based on how user interact with the device.
 
@@ -369,19 +369,19 @@ MAGNETAR enables user to run and/or configure modes per application. Cooldown an
 
 - `endurance+`
 
-  > This mode reduces CPU frequencies by 25% and GPU frequencies by 50%, favoring battery life over performance and giving user an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
+  > This mode reduces CPU and GPU frequencies by 35%, favoring battery life over performance and giving user an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
 
 - `endurance`
 
-  > This mode reduces CPU and GPU frequencies by about 20% and 40%, respectively, allowing user to gain an extra screen on time at the expense of performance.
+  > This mode reduces CPU and GPU frequencies by about 25%, allowing user to gain an extra screen on time at the expense of performance.
 
 - `balance`
 
-  > This mode reduces CPU frequencies by about 15% and GPU frequencies by 25%, giving user just enough performance while saving battery life.
+  > This mode reduces CPU and GPU frequencies by about 15%, giving user just enough performance while saving battery life.
 
 - `balance+`
 
-  > This mode will still reduce frequencies by 5% and GPU frequencies by 10%, enough to handle heavy tasks but not all the way through.
+  > This mode will still reduce frequencies by 10% of CPU and GPU, enough to handle heavy tasks but not all the way through.
 
 - `extreme`
 

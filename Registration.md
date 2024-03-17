@@ -16,12 +16,11 @@ You can ask one of the admins in [MAGNETAR](https://telegram.dog/MAGNETARCHAT) f
 
 ### Payment Mode
 
-Payment methods such as [PayPal](https://paypal.me/alquiogue) and cryptocurrency are accepted.
+Payment methods such as [PayPal](https://paypal.me/alquiogue), Payoneer and cryptocurrency are accepted.
 
 - Paypal Email: `siosonkylebrandon@gmail.com`
-- Binance Pay ID: `348727047`
 
-If these options are not available, please contact [Kyliekyler](https://telegram.dog/+rXrX0QhCGmczODJl) to discuss alternative payment methods.
+For inquiries about Payoneer, cryptocurrencies, or other payment options, please contact [Kyliekyler](https://telegram.dog/+rXrX0QhCGmczODJl) directly.
 
 ### Key Verification
 
