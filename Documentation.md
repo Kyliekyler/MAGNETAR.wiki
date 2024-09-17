@@ -163,23 +163,23 @@ Example Usages:
 
 <h3 id="core-control">💻 | Core Control</h3>
 
-MAGNETAR allows users to manage the cpu cores with variable intensity. This can also be set per-application with MAGNETAR+
+MAGNETAR allows users to manage the CPU cores with variable intensity. This can also be set per-application with MAGNETAR+.
 
 - `dynamic`
 
-  > Automatically controls the cpu cores depending on the phone usage.
+  > Automatically controls the CPU cores depending on the device usage.
   
 - `light`
 
-  > Disables one of the big cpu core to reduce power consumption with little to no changes on overall experience.
+  > Disables one of the big CPU core to reduce power consumption with little to no changes on overall experience.
   
-- `moderare`
+- `moderate`
 
-  > Disables one of the big cpu core and one of the small cpu cores to further reduce the power consumption with a minor impact on device performance especially under high load
+  > Disables one of the big CPU core and one of the small CPU cores to further reduce the power consumption with a minor impact on device performance especially under high load
   
 - `aggressive`
 
-  > Disables 2 small cpu cores and 1 big cpu core to extremely cut the power consumption of the device but brings noticeable effects the device's overall performance even on moderate loads.
+  > Disables 2 small CPU cores and 1 big CPU core to extremely cut the power consumption of the device but brings noticeable effects the device's overall performance even on moderate loads.
 
 Example Usages:
 
