@@ -8,6 +8,22 @@
 
 The purpose of this page is to give you all information about what has been changed, added, and/or removed in MAGNETAR.
 
+### 19.5.0 (X-RAY)
+
+- Fixed Notifier Permissions
+- Increased FPS Throttling Value to Half of Max Refresh-Rate for A13+
+- Improved Training Algorithm Efficiency
+- Improved Debug Logging
+- Improved Daemon Runtime
+- Fixed CPU and GPU Frequency Scaling for Some Devices
+- Fixed Notification Function
+- Added CPU Core Control
+- Adjusted Ram Management Aggressiveness on Sleep Mode
+- Adjusted CPU Freq Scaling Aggressiveness
+- Added Support for Android 15
+- Removed Unnecessary Checking of Config
+- Updated Dependencies
+
 ### 19.4.0 (WHISKEY)
 
 - Added Ability to Set ART Optimization Profile Without Running Optimization

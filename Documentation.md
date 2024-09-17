@@ -161,6 +161,47 @@ Example Usages:
 # magnetar --config load file
 ```
 
+<h3 id="core-control" | Core Control</h3>
+
+MAGNETAR allows users to manage the cpu cores with variable intensity. This can also be set per-application with MAGNETAR+
+
+- `dynamic`
+
+  > Automatically controls the cpu cores depending on the phone usage.
+  
+- `light`
+
+  > Disables one of the big cpu core to reduce power consumption with little to no changes on overall experience.
+  
+- `moderare`
+
+  > Disables one of the big cpu core and one of the small cpu cores to further reduce the power consumption with a minor impact on device performance especially under high load
+  
+- `aggressive`
+
+  > Disables 2 small cpu cores and 1 big cpu core to extremely cut the power consumption of the device but brings noticeable effects the device's overall performance even on moderate loads.
+
+Example Usages:
+
+```
+# magnetar --core-control dynamic
+# magnetar --core-control disable
+```
+
+<h4 id="core-control-profiling">✏️ | Profiling</h4>
+
+Adding:
+
+```
+# magnetar --core-control set <profile> <com.package.name>
+```
+
+Removing:
+
+```
+# magnetar --core-control unset <com.package.name>
+```
+
 <h3 id="database">🗃️ | Database</h3>
 
 MAGNETAR allows users to manage and view saved data for per-app profiles such as renderer, refresh rate, kcal, and others...
@@ -359,7 +400,7 @@ Example Usages:
 
 MAGNETAR enables user to run and/or configure modes per application. Cooldown and sleep modes, for example, cannot be overridden.
 
-- `disable` (Not Recommended)
+- `disable`
 
   > This will disable tuning profiles and run MAGNETAR as daemon-only mode in which other functionality like kcal, refresh-rate, etc. will still work.
 
@@ -369,7 +410,7 @@ MAGNETAR enables user to run and/or configure modes per application. Cooldown an
 
 - `endurance+`
 
-  > This mode reduces CPU and GPU frequencies by 35%, favoring battery life over performance and giving user an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
+  > This mode reduces CPU and GPU frequencies by 30%, favoring battery life over performance and giving user an extra screen on time. This option is not available through the CLI, but it can be enabled by enabling system battery saver or automatically by the powersave option.
 
 - `endurance`
 
@@ -377,7 +418,7 @@ MAGNETAR enables user to run and/or configure modes per application. Cooldown an
 
 - `balance`
 
-  > This mode reduces CPU and GPU frequencies by about 15%, giving user just enough performance while saving battery life.
+  > This mode reduces CPU and GPU frequencies by about 20%, giving user just enough performance while saving battery life.
 
 - `balance+`
 
