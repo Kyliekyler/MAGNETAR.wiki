@@ -161,7 +161,7 @@ Example Usages:
 # magnetar --config load file
 ```
 
-<h3 id="core-control" | Core Control</h3>
+<h3 id="core-control">💻 | Core Control</h3>
 
 MAGNETAR allows users to manage the cpu cores with variable intensity. This can also be set per-application with MAGNETAR+
 
