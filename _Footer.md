@@ -4,5 +4,5 @@
   <a href="https://facebook.com/MAGNETAR1999"><img src="https://img.shields.io/badge/Facebook-Page-blue?logo=facebook&style=social"></a>
   <a href="https://forum.xda-developers.com/t/module-magnetar.4372135/"><img src="https://img.shields.io/badge/XDA-Thread-purple?logo=xdadevelopers&style=social"></a>
   <br/>
-  MAGNETAR © 2019-2024
+  MAGNETAR © 2019-2025
 </p>
