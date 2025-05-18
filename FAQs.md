@@ -2,7 +2,7 @@
   <img src="https://telegra.ph/file/66ccb5726f1ef57c99d36.png">
 </p>
 
-[![MAGNEPEDIA](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FKyliekyler%2FMAGNETAR%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=wikipedia.svg&icon_color=%23E7E7E7&title=Wiki+Views&edge_flat=false)](https://github.com/Kyliekyler/MAGNETAR/wiki)
+[![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FKyliekyler%2FMAGNETAR%2Fwiki&label=Wiki+Views&icon=people&color=%23f8f9fa)](https://github.com/Kyliekyler/MAGNETAR/wiki)
 
 ## FAQs
 
